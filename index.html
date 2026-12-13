@@ -1,0 +1,2465 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#B8DFF8">
+
+    <title>Rhion Turns One | Birthday Invitation</title>
+
+    <meta name="description"
+          content="Join us as we celebrate Rhion Dwayne Bautista's first birthday!">
+
+    <meta property="og:title"
+          content="Rhion Turns One!">
+
+    <meta property="og:description"
+          content="January 31, 2027 | 12:30 PM">
+
+    <meta property="og:image"
+          content="assets/cover.webp">
+
+    <!-- BOOTSTRAP -->
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- BOOTSTRAP ICONS -->
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+        rel="stylesheet">
+
+    <!-- GOOGLE FONTS -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Graduate&family=Pacifico&family=Poppins:wght@400;500;600;700;800&family=Roboto+Slab:wght@400;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <style>
+
+        /* ====================================
+           COLOR PALETTE
+        ==================================== */
+
+        :root {
+
+            --navy: #0B294B;
+            --blue: #3478AC;
+            --sky: #A8D9F7;
+            --light-blue: #D7EEFF;
+            --orange: #FF812C;
+            --white: #FFFFFF;
+            --cream: #FFFEF8;
+
+        }
+
+        /* ====================================
+           GENERAL SETTINGS
+        ==================================== */
+
+        * {
+
+            margin: 0;
+            padding: 0;
+
+            box-sizing: border-box;
+
+            -webkit-tap-highlight-color:
+                transparent;
+
+        }
+
+        html {
+
+            scroll-behavior: smooth;
+
+            background: var(--navy);
+
+        }
+
+        body {
+
+            width: 100%;
+
+            max-width: 480px;
+
+            margin: auto;
+
+            overflow-x: hidden;
+
+            font-family: 'Roboto Slab', serif;
+
+            color: var(--navy);
+
+            text-align: center;
+
+            background: linear-gradient(
+                180deg,
+                #B5DFF9,
+                #D8EFFF,
+                #B5DFF9
+            );
+
+            min-height: 100vh;
+
+        }
+
+        img {
+
+            display: block;
+
+            max-width: 100%;
+
+        }
+
+        button {
+
+            cursor: pointer;
+
+            border: none;
+
+        }
+
+        [hidden] {
+
+            display: none !important;
+
+        }
+
+        /* ====================================
+           OPENING INVITATION
+        ==================================== */
+
+        #coverPage {
+
+            position: relative;
+
+            width: 100%;
+
+            min-height: 100vh;
+            min-height: 100svh;
+
+            display: flex;
+
+            flex-direction: column;
+
+            justify-content: center;
+
+            align-items: center;
+
+            background: #B5DFF9;
+
+            overflow: hidden;
+
+            padding-bottom: 20px;
+
+        }
+
+        .cover-image {
+
+            width: 100%;
+
+            max-height: 88svh;
+
+            object-fit: contain;
+
+            animation: coverEntrance
+                1.3s ease forwards;
+
+        }
+
+        /* ====================================
+           OPEN BUTTON
+        ==================================== */
+
+        .open-button {
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            gap: 15px;
+
+            width: 82%;
+
+            max-width: 380px;
+
+            padding: 14px 20px;
+
+            border-radius: 50px;
+
+            border: 2px solid white;
+
+            background: linear-gradient(
+                180deg,
+                #153E6C,
+                #071F3B
+            );
+
+            color: white;
+
+            font-size: 20px;
+
+            font-family: 'Roboto Slab', serif;
+
+            font-weight: 700;
+
+            box-shadow:
+                0 6px 15px rgba(0, 36, 75, 0.25);
+
+            z-index: 10;
+
+            transition: 0.3s ease;
+
+            animation: buttonEntrance
+                1s ease 0.5s both;
+
+        }
+
+        .open-button:active {
+
+            transform: scale(0.95);
+
+        }
+
+        .open-button i {
+
+            font-size: 24px;
+
+            animation: arrowMove
+                1.5s ease-in-out infinite;
+
+        }
+
+        /* ====================================
+           MAIN INVITATION
+        ==================================== */
+
+        #mainInvitation {
+
+            position: relative;
+
+            overflow: hidden;
+
+            min-height: 100vh;
+
+            background:
+
+                radial-gradient(
+                    circle at center,
+                    rgba(255,255,255,0.65),
+                    transparent 65%
+                ),
+
+                linear-gradient(
+                    180deg,
+                    #B4DDF8,
+                    #D9EFFF,
+                    #B9E0FA
+                );
+
+        }
+
+        .invitation-content {
+
+            position: relative;
+
+            z-index: 2;
+
+            padding: 25px 15px;
+
+        }
+
+        /* ====================================
+           LOGO
+        ==================================== */
+
+        .team-logo {
+
+            width: 65%;
+
+            max-width: 280px;
+
+            margin: 5px auto 20px;
+
+            mask-image:
+
+                radial-gradient(
+                    ellipse 65% 65%,
+                    black 65%,
+                    transparent 100%
+                );
+
+        }
+
+        /* ====================================
+           INVITATION MESSAGE
+        ==================================== */
+
+        .invitation-heading {
+
+            font-family: 'Pacifico', cursive;
+
+            font-size: clamp(
+                35px,
+                10vw,
+                48px
+            );
+
+            line-height: 1.5;
+
+            color: var(--navy);
+
+            transform: rotate(-4deg);
+
+            margin: 10px 0 25px;
+
+        }
+
+        .invitation-message {
+
+            font-size: 20px;
+
+            font-weight: 500;
+
+            line-height: 1.5;
+
+            margin-bottom: 10px;
+
+        }
+
+        .invitation-message strong {
+
+            font-weight: 800;
+
+        }
+
+        /* ====================================
+           BASKETBALL ANIMATION
+        ==================================== */
+
+        .basketball-area {
+
+            position: relative;
+
+            width: 100%;
+
+            height: auto;
+
+            margin: 0 auto;
+
+            overflow: hidden;
+
+        }
+
+        .basketball-svg {
+
+            width: 100%;
+
+            max-width: 390px;
+
+            display: block;
+
+            margin: auto;
+
+        }
+
+        #spinningBall {
+
+            transform-origin: 0 0;
+
+            animation: spinBall
+                1.1s linear infinite;
+
+        }
+
+        #basketballNet {
+
+            transform-origin: 185px 119px;
+
+        }
+
+        /* ====================================
+           BIRTHDAY TICKET
+        ==================================== */
+
+        .birthday-ticket {
+
+            position: relative;
+
+            width: 100%;
+
+            background: var(--cream);
+
+            padding: 15px 18px 20px;
+
+            border-radius: 15px;
+
+            box-shadow:
+                0 10px 25px rgba(10,42,78,0.15);
+
+            margin: 0 auto 25px;
+
+            mask:
+
+                radial-gradient(
+                    circle at 0 50%,
+                    transparent 7px,
+                    black 8px
+                )
+
+                left center / 51% 42px repeat-y,
+
+                radial-gradient(
+                    circle at 100% 50%,
+                    transparent 7px,
+                    black 8px
+                )
+
+                right center / 51% 42px repeat-y;
+
+        }
+
+        .ticket-stripes {
+
+            height: 15px;
+
+            width: 100%;
+
+            margin-bottom: 15px;
+
+            background:
+
+                repeating-linear-gradient(
+                    -55deg,
+                    #0B294B 0px,
+                    #0B294B 12px,
+                    transparent 12px,
+                    transparent 24px
+                );
+
+        }
+
+        .ticket-title {
+
+            font-family: 'Graduate', serif;
+
+            font-size: clamp(
+                22px,
+                6vw,
+                29px
+            );
+
+            font-weight: 700;
+
+            color: var(--navy);
+
+            margin-bottom: 20px;
+
+            white-space: nowrap;
+
+        }
+
+        .ticket-title i {
+
+            font-size: 17px;
+
+            vertical-align: middle;
+
+        }
+
+        /* ====================================
+           EVENT INFORMATION
+        ==================================== */
+
+        .event-table {
+
+            display: grid;
+
+            grid-template-columns: 33% 67%;
+
+            text-align: left;
+
+            border-bottom: 1px solid var(--navy);
+
+            margin-bottom: 20px;
+
+        }
+
+        .event-label {
+
+            border-top: 1px solid var(--navy);
+
+            padding: 12px 5px;
+
+            font-size: clamp(
+                14px,
+                4vw,
+                18px
+            );
+
+            font-weight: 800;
+
+        }
+
+        .event-value {
+
+            border-top: 1px solid var(--navy);
+
+            border-left: 1px solid var(--navy);
+
+            padding: 12px;
+
+            font-size: clamp(
+                14px,
+                4vw,
+                18px
+            );
+
+            font-weight: 500;
+
+            line-height: 1.5;
+
+        }
+
+        .event-value strong {
+
+            font-weight: 800;
+
+        }
+
+        /* ====================================
+           GOOGLE MAPS BUTTONS
+        ==================================== */
+
+        .map-buttons {
+
+            display: flex;
+
+            gap: 10px;
+
+            justify-content: center;
+
+            margin-bottom: 20px;
+
+        }
+
+        .map-button {
+
+            flex: 1;
+
+            display: flex;
+
+            flex-direction: column;
+
+            align-items: center;
+
+            justify-content: center;
+
+            gap: 5px;
+
+            text-decoration: none;
+
+            background: var(--navy);
+
+            border-radius: 15px;
+
+            color: white;
+
+            padding: 12px 5px;
+
+            font-size: clamp(
+                13px,
+                3.8vw,
+                17px
+            );
+
+            font-weight: 700;
+
+            transition: 0.25s ease;
+
+        }
+
+        .map-button i {
+
+            font-size: 25px;
+
+        }
+
+        .map-button:active {
+
+            transform: scale(0.95);
+
+            background: var(--blue);
+
+        }
+
+        /* ====================================
+           BARCODE
+        ==================================== */
+
+        .ticket-bottom {
+
+            border-top: 4px dotted var(--navy);
+
+            padding-top: 15px;
+
+            display: flex;
+
+            justify-content: space-around;
+
+            align-items: center;
+
+        }
+
+        .barcode {
+
+            width: 65%;
+
+            height: 48px;
+
+            background:
+
+                repeating-linear-gradient(
+                    90deg,
+
+                    #0B294B 0px,
+                    #0B294B 3px,
+
+                    transparent 3px,
+                    transparent 6px,
+
+                    #0B294B 6px,
+                    #0B294B 8px,
+
+                    transparent 8px,
+                    transparent 11px,
+
+                    #0B294B 11px,
+                    #0B294B 16px,
+
+                    transparent 16px,
+                    transparent 20px,
+
+                    #0B294B 20px,
+                    #0B294B 21px,
+
+                    transparent 21px,
+                    transparent 25px
+                );
+
+        }
+
+        .ticket-number {
+
+            font-family: 'Graduate', serif;
+
+            font-size: 42px;
+
+            font-weight: 900;
+
+            line-height: 1;
+
+        }
+
+        /* ====================================
+           COUNTDOWN
+        ==================================== */
+
+        .countdown-title {
+
+            font-family: 'Graduate', serif;
+
+            font-size: 22px;
+
+            margin-top: 35px;
+
+            margin-bottom: 15px;
+
+        }
+
+        .countdown {
+
+            display: flex;
+
+            justify-content: space-evenly;
+
+            align-items: center;
+
+            background: var(--navy);
+
+            padding: 20px 5px;
+
+            border-radius: 18px;
+
+            color: white;
+
+            width: 100%;
+
+            margin-bottom: 35px;
+
+            box-shadow:
+                0 7px 18px rgba(10,42,78,0.18);
+
+        }
+
+        .countdown-box {
+
+            flex: 1;
+
+            border-right:
+                1px solid rgba(255,255,255,0.3);
+
+        }
+
+        .countdown-box:last-child {
+
+            border-right: none;
+
+        }
+
+        .countdown-box span {
+
+            display: block;
+
+            font-family: 'Graduate', serif;
+
+            font-size: clamp(
+                23px,
+                6vw,
+                30px
+            );
+
+            line-height: 1.4;
+
+            font-weight: bold;
+
+        }
+
+        .countdown-box small {
+
+            display: block;
+
+            font-family: 'Poppins', sans-serif;
+
+            font-size: 10px;
+
+            letter-spacing: 1px;
+
+        }
+
+        /* ====================================
+           GAME DAY COLORS
+        ==================================== */
+
+        .game-day {
+
+            padding: 30px 0 10px;
+
+            border-top:
+                2px solid rgba(255,255,255,0.9);
+
+        }
+
+        .section-heading {
+
+            font-size: clamp(
+                25px,
+                7vw,
+                33px
+            );
+
+            font-weight: 900;
+
+            font-style: italic;
+
+            color: var(--navy);
+
+            margin-bottom: 25px;
+
+        }
+
+        .color-container {
+
+            display: flex;
+
+            justify-content: center;
+
+            gap: 25px;
+
+            margin-bottom: 25px;
+
+        }
+
+        .color-item {
+
+            display: flex;
+
+            flex-direction: column;
+
+            align-items: center;
+
+            gap: 10px;
+
+            font-weight: 700;
+
+            font-size: 16px;
+
+        }
+
+        .color-circle {
+
+            width: clamp(
+                55px,
+                16vw,
+                75px
+            );
+
+            height: clamp(
+                55px,
+                16vw,
+                75px
+            );
+
+            border-radius: 50%;
+
+            border: 3px solid white;
+
+            box-shadow:
+                0 5px 12px rgba(0,0,0,0.1);
+
+        }
+
+        .sky-blue {
+
+            background: #87C7EF;
+
+        }
+
+        .navy-blue {
+
+            background: #0B294B;
+
+        }
+
+        .white {
+
+            background: #FFFFFF;
+
+            border: 2px solid #0B294B;
+
+        }
+
+        .dress-message {
+
+            font-size: 21px;
+
+            font-style: italic;
+
+            font-weight: 500;
+
+            margin: 20px 0;
+
+        }
+
+        /* ====================================
+           BIRTHDAY CAKE
+        ==================================== */
+
+        .cake-container {
+
+            position: relative;
+
+            width: 100%;
+
+            margin: 10px auto 20px;
+
+            animation: cakeFloat
+                4s ease-in-out infinite;
+
+        }
+
+        .cake-image {
+
+            width: 100%;
+
+            display: block;
+
+            mask-image:
+
+                radial-gradient(
+                    ellipse 69% 62%,
+                    black 73%,
+                    transparent 100%
+                );
+
+        }
+
+        .candle-flame {
+
+            position: absolute;
+
+            top: 4%;
+
+            left: 60.3%;
+
+            width: 2.3%;
+
+            height: 7%;
+
+            border-radius:
+                70% 30% 65% 35%;
+
+            background: #FFFBC3;
+
+            box-shadow:
+
+                0 0 8px #FFAE2C,
+
+                0 0 16px #FFAE2C,
+
+                0 0 24px #FFD166;
+
+            animation: candleFlicker
+                0.45s ease-in-out infinite alternate;
+
+        }
+
+        /* ====================================
+           CLOSING MESSAGE
+        ==================================== */
+
+        .closing-section {
+
+            padding: 10px 0 40px;
+
+        }
+
+        .closing-message {
+
+            font-size: clamp(
+                25px,
+                7vw,
+                34px
+            );
+
+            font-weight: 800;
+
+            font-style: italic;
+
+            line-height: 1.3;
+
+            transform: rotate(-3deg);
+
+            margin-bottom: 30px;
+
+        }
+
+        .family-message {
+
+            font-size: 21px;
+
+            font-weight: 500;
+
+            margin-bottom: 0;
+
+        }
+
+        .family-name {
+
+            font-size: 23px;
+
+            font-weight: 800;
+
+            margin-top: 5px;
+
+        }
+
+        .footer-number {
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            gap: 15px;
+
+            margin-top: 25px;
+
+            font-family: 'Graduate', serif;
+
+            font-size: 23px;
+
+        }
+
+        .footer-number::before,
+        .footer-number::after {
+
+            content: "";
+
+            height: 2px;
+
+            width: 60px;
+
+            background: var(--navy);
+
+        }
+
+        /* ====================================
+           CONFETTI
+        ==================================== */
+
+        .confetti {
+
+            position: fixed;
+
+            top: -20px;
+
+            width: 8px;
+
+            height: 14px;
+
+            z-index: 9999;
+
+            pointer-events: none;
+
+        }
+
+        /* ====================================
+           SCROLL REVEAL
+        ==================================== */
+
+        .reveal {
+
+            opacity: 0;
+
+            transform: translateY(35px);
+
+            transition:
+
+                opacity 0.85s ease,
+
+                transform 0.85s ease;
+
+        }
+
+        .reveal.active {
+
+            opacity: 1;
+
+            transform: translateY(0);
+
+        }
+
+        /* ====================================
+           OPENING TRANSITION
+        ==================================== */
+
+        .opening {
+
+            animation: openingAnimation
+                0.8s ease forwards;
+
+        }
+
+        /* ====================================
+           KEYFRAME ANIMATIONS
+        ==================================== */
+
+        @keyframes coverEntrance {
+
+            from {
+
+                opacity: 0;
+
+                transform: scale(1.05);
+
+            }
+
+            to {
+
+                opacity: 1;
+
+                transform: scale(1);
+
+            }
+
+        }
+
+        @keyframes buttonEntrance {
+
+            from {
+
+                opacity: 0;
+
+                transform: translateY(20px);
+
+            }
+
+            to {
+
+                opacity: 1;
+
+                transform: translateY(0);
+
+            }
+
+        }
+
+        @keyframes openingAnimation {
+
+            0% {
+
+                opacity: 1;
+
+                transform: scale(1);
+
+            }
+
+            100% {
+
+                opacity: 0;
+
+                transform: scale(1.12);
+
+            }
+
+        }
+
+        @keyframes arrowMove {
+
+            0%, 100% {
+
+                transform: translateX(0);
+
+            }
+
+            50% {
+
+                transform: translateX(7px);
+
+            }
+
+        }
+
+        @keyframes spinBall {
+
+            from {
+
+                transform: rotate(0deg);
+
+            }
+
+            to {
+
+                transform: rotate(360deg);
+
+            }
+
+        }
+
+        @keyframes cakeFloat {
+
+            0%, 100% {
+
+                transform: translateY(0);
+
+            }
+
+            50% {
+
+                transform: translateY(-8px);
+
+            }
+
+        }
+
+        @keyframes candleFlicker {
+
+            from {
+
+                transform:
+                    scale(1)
+                    rotate(-4deg);
+
+                opacity: 0.9;
+
+            }
+
+            to {
+
+                transform:
+                    scale(0.8, 1.2)
+                    rotate(10deg);
+
+                opacity: 1;
+
+            }
+
+        }
+
+        /* ====================================
+           SMALL PHONES
+        ==================================== */
+
+        @media screen and (max-width: 360px) {
+
+            .invitation-content {
+
+                padding: 20px 12px;
+
+            }
+
+            .birthday-ticket {
+
+                padding: 14px;
+
+            }
+
+            .ticket-title {
+
+                font-size: 20px;
+
+            }
+
+            .ticket-title i {
+
+                font-size: 13px;
+
+            }
+
+            .event-label,
+            .event-value {
+
+                font-size: 14px;
+
+            }
+
+            .open-button {
+
+                font-size: 17px;
+
+            }
+
+            .color-container {
+
+                gap: 18px;
+
+            }
+
+            .countdown-box small {
+
+                font-size: 9px;
+
+            }
+
+        }
+
+        /* ====================================
+           ACCESSIBILITY
+        ==================================== */
+
+        @media (prefers-reduced-motion: reduce) {
+
+            * {
+
+                animation: none !important;
+
+                transition: none !important;
+
+                scroll-behavior: auto !important;
+
+            }
+
+            .reveal {
+
+                opacity: 1;
+
+                transform: none;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- ====================================
+         BACKGROUND MUSIC
+    ===================================== -->
+
+    <audio id="backgroundMusic"
+           loop
+           preload="auto">
+
+        <source
+            src="assets/song.mp3"
+            type="audio/mpeg">
+
+    </audio>
+
+    <!-- ====================================
+         OPENING PAGE
+    ===================================== -->
+
+    <section id="coverPage">
+
+        <img
+            src="assets/cover.webp"
+            alt="Rhion Dwayne Bautista Turns One"
+            class="cover-image">
+
+        <button
+            id="openInvitation"
+            class="open-button"
+            type="button">
+
+            Open Invitation
+
+            <i class="bi bi-arrow-right"></i>
+
+        </button>
+
+    </section>
+
+    <!-- ====================================
+         MAIN INVITATION
+    ===================================== -->
+
+    <main id="mainInvitation" hidden>
+
+        <div class="invitation-content">
+
+            <!-- TEAM LOGO -->
+
+            <div class="reveal">
+
+                <img
+                    src="assets/logo.webp"
+                    alt="Team Bautista"
+                    class="team-logo">
+
+            </div>
+
+            <!-- INVITATION MESSAGE -->
+
+            <div class="reveal">
+
+                <h1 class="invitation-heading">
+
+                    You're invited!
+
+                </h1>
+
+                <p class="invitation-message">
+
+                    Join us for
+
+                    <br>
+
+                    <strong>
+
+                        Rhion's first birthday!
+
+                    </strong>
+
+                </p>
+
+            </div>
+
+            <!-- ====================================
+                 ANIMATED BASKETBALL AND HOOP
+            ===================================== -->
+
+            <div class="basketball-area">
+
+                <svg
+                    class="basketball-svg"
+                    viewBox="0 0 360 187"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true">
+
+                    <!-- Backboard -->
+
+                    <rect
+                        x="118"
+                        y="47"
+                        width="134"
+                        height="84"
+                        rx="6"
+                        fill="#75B8E1"
+                        fill-opacity="0.45"
+                        stroke="white"
+                        stroke-width="5">
+
+                    </rect>
+
+                    <!-- Backboard Square -->
+
+                    <path
+                        d="M155 117 V81 H215 V117"
+                        fill="none"
+                        stroke="white"
+                        stroke-width="5">
+
+                    </path>
+
+                    <!-- Net -->
+
+                    <g
+                        id="basketballNet"
+                        fill="none"
+                        stroke="white"
+                        stroke-width="2.6">
+
+                        <path
+                            d="
+                            M150 119
+                            L166 162
+                            H204
+                            L220 119
+
+                            M150 119
+                            L190 162
+
+                            M170 119
+                            L207 155
+
+                            M190 119
+                            L214 139
+
+                            M220 119
+                            L180 162
+
+                            M200 119
+                            L163 155
+
+                            M180 119
+                            L156 139
+                            ">
+
+                        </path>
+
+                    </g>
+
+                    <!-- Basketball Rim -->
+
+                    <ellipse
+                        cx="185"
+                        cy="119"
+                        rx="36"
+                        ry="5"
+                        fill="none"
+                        stroke="#FF7624"
+                        stroke-width="5">
+
+                    </ellipse>
+
+                    <!-- Animated Basketball -->
+
+                    <g
+                        id="basketball"
+                        transform="translate(39 149)">
+
+                        <g
+                            id="spinningBall"
+                            stroke="#0B294B"
+                            stroke-width="2.4"
+                            fill="none">
+
+                            <circle
+                                r="21"
+                                fill="#FF872C">
+
+                            </circle>
+
+                            <path
+                                d="
+                                M-21 0 H21
+                                M0 -21 V21
+
+                                M-15 -15
+                                Q0 0 -15 15
+
+                                M15 -15
+                                Q0 0 15 15
+                                ">
+
+                            </path>
+
+                        </g>
+
+                    </g>
+
+                    <!-- Front Rim -->
+
+                    <path
+                        d="M149 119 Q185 130 221 119"
+                        fill="none"
+                        stroke="#ED6216"
+                        stroke-width="5"
+                        stroke-linecap="round">
+
+                    </path>
+
+                </svg>
+
+            </div>
+
+            <!-- ====================================
+                 BIRTHDAY TICKET
+            ===================================== -->
+
+            <section class="birthday-ticket reveal">
+
+                <div class="ticket-stripes"></div>
+
+                <h2 class="ticket-title">
+
+                    <i class="bi bi-star-fill"></i>
+
+                    BIRTHDAY PASS
+
+                    <i class="bi bi-star-fill"></i>
+
+                </h2>
+
+                <!-- EVENT DETAILS -->
+
+                <div class="event-table">
+
+                    <div class="event-label">
+
+                        Event Date
+
+                    </div>
+
+                    <div class="event-value">
+
+                        January 31, 2027
+
+                    </div>
+
+                    <div class="event-label">
+
+                        Time
+
+                    </div>
+
+                    <div class="event-value">
+
+                        12:30 PM
+
+                    </div>
+
+                    <div class="event-label">
+
+                        Venue
+
+                    </div>
+
+                    <div class="event-value">
+
+                        <strong>
+
+                            Barangay 623 Hall
+
+                        </strong>
+
+                        <br>
+
+                        Makisig Street
+
+                    </div>
+
+                </div>
+
+                <!-- GOOGLE MAPS -->
+
+                <div class="map-buttons">
+
+                    <a
+                        href="https://www.google.com/maps/dir/?api=1&destination=14.5895826,121.0200842"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="map-button">
+
+                        <i class="bi bi-geo-alt-fill"></i>
+
+                        Get Directions
+
+                    </a>
+
+                    <a
+                        href="https://www.google.com/maps/@?api=1&map_action=pano&pano=kIjuWNgd2Zv_iTazsMG4hg&heading=70.12&pitch=0.08"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="map-button">
+
+                        <i class="bi bi-person-standing"></i>
+
+                        Street View
+
+                    </a>
+
+                </div>
+
+                <!-- BARCODE -->
+
+                <div class="ticket-bottom">
+
+                    <div class="barcode"></div>
+
+                    <div class="ticket-number">
+
+                        01
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- ====================================
+                 LIVE COUNTDOWN
+            ===================================== -->
+
+            <section class="reveal">
+
+                <h2 class="countdown-title">
+
+                    GAME DAY COUNTDOWN
+
+                </h2>
+
+                <div
+                    class="countdown"
+                    id="countdown"
+                    role="timer">
+
+                    <div class="countdown-box">
+
+                        <span id="days">00</span>
+
+                        <small>DAYS</small>
+
+                    </div>
+
+                    <div class="countdown-box">
+
+                        <span id="hours">00</span>
+
+                        <small>HOURS</small>
+
+                    </div>
+
+                    <div class="countdown-box">
+
+                        <span id="minutes">00</span>
+
+                        <small>MINUTES</small>
+
+                    </div>
+
+                    <div class="countdown-box">
+
+                        <span id="seconds">00</span>
+
+                        <small>SECONDS</small>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- ====================================
+                 GAME DAY COLORS
+            ===================================== -->
+
+            <section class="game-day reveal">
+
+                <h2 class="section-heading">
+
+                    Game Day Colors
+
+                </h2>
+
+                <div class="color-container">
+
+                    <div class="color-item">
+
+                        <div
+                            class="color-circle sky-blue">
+
+                        </div>
+
+                        <span>Sky Blue</span>
+
+                    </div>
+
+                    <div class="color-item">
+
+                        <div
+                            class="color-circle navy-blue">
+
+                        </div>
+
+                        <span>Navy</span>
+
+                    </div>
+
+                    <div class="color-item">
+
+                        <div
+                            class="color-circle white">
+
+                        </div>
+
+                        <span>White</span>
+
+                    </div>
+
+                </div>
+
+                <p class="dress-message">
+
+                    Wear your favorite clothes.
+
+                </p>
+
+            </section>
+
+            <!-- ====================================
+                 BIRTHDAY CAKE
+            ===================================== -->
+
+            <section class="reveal">
+
+                <div class="cake-container">
+
+                    <img
+                        src="assets/cake.webp"
+                        alt="Basketball Birthday Cake"
+                        class="cake-image">
+
+                    <div class="candle-flame"></div>
+
+                </div>
+
+            </section>
+
+            <!-- ====================================
+                 CLOSING MESSAGE
+            ===================================== -->
+
+            <footer class="closing-section reveal">
+
+                <h2 class="closing-message">
+
+                    We can't wait to
+
+                    <br>
+
+                    celebrate with you!
+
+                </h2>
+
+                <p class="family-message">
+
+                    Love,
+
+                </p>
+
+                <h3 class="family-name">
+
+                    The Bautista Family
+
+                </h3>
+
+                <div class="footer-number">
+
+                    <i class="bi bi-star-fill"></i>
+
+                    01
+
+                    <i class="bi bi-star-fill"></i>
+
+                </div>
+
+            </footer>
+
+        </div>
+
+    </main>
+
+    <!-- ====================================
+         JAVASCRIPT
+    ===================================== -->
+
+    <script>
+
+        // ====================================
+        // CONFIGURATION
+        // ====================================
+
+        const eventDate = new Date(
+            "2027-01-31T12:30:00+08:00"
+        ).getTime();
+
+        const musicVolume = 0.4;
+
+        const confettiAmount = 80;
+
+        const reducedMotion = window.matchMedia(
+            "(prefers-reduced-motion: reduce)"
+        ).matches;
+
+
+        // ====================================
+        // ELEMENTS
+        // ====================================
+
+        const coverPage =
+            document.getElementById("coverPage");
+
+        const openButton =
+            document.getElementById("openInvitation");
+
+        const mainInvitation =
+            document.getElementById("mainInvitation");
+
+        const backgroundMusic =
+            document.getElementById("backgroundMusic");
+
+
+        // ====================================
+        // OPEN INVITATION
+        // ====================================
+
+        openButton.addEventListener(
+            "click",
+
+            function () {
+
+                // Prevent multiple clicks
+
+                openButton.disabled = true;
+
+
+                // Automatically play music
+
+                backgroundMusic.volume =
+                    musicVolume;
+
+                backgroundMusic.loop = true;
+
+                backgroundMusic.play()
+
+                    .catch(function (error) {
+
+                        console.warn(
+                            "Music unavailable:",
+                            error
+                        );
+
+                    });
+
+
+                // Opening animation
+
+                coverPage.classList.add(
+                    "opening"
+                );
+
+
+                setTimeout(function () {
+
+                    coverPage.hidden = true;
+
+                    mainInvitation.hidden = false;
+
+                    window.scrollTo({
+
+                        top: 0,
+
+                        behavior: "instant"
+
+                    });
+
+
+                    // Start animations
+
+                    initializeScrollAnimations();
+
+                    if (!reducedMotion) {
+
+                        createConfetti();
+
+                        animateBasketball();
+
+                    }
+
+                    // Start countdown
+
+                    startCountdown();
+
+                }, reducedMotion ? 0 : 800);
+
+            }
+
+        );
+
+
+        // ====================================
+        // BASKETBALL SHOOTING ANIMATION
+        // ====================================
+
+        function animateBasketball() {
+
+            const basketball =
+                document.getElementById(
+                    "basketball"
+                );
+
+            const net =
+                document.getElementById(
+                    "basketballNet"
+                );
+
+            const startTime =
+                performance.now();
+
+            let lastCycle = -1;
+
+            const cycleDuration = 3000;
+
+
+            function animate(currentTime) {
+
+                const elapsed =
+                    currentTime - startTime;
+
+                const cycle =
+                    Math.floor(
+                        elapsed / cycleDuration
+                    );
+
+                const time =
+                    (elapsed % cycleDuration)
+                    / 1000;
+
+                let x = 39;
+
+                let y = 149;
+
+
+                // Basketball dribbling
+
+                if (time < 0.8) {
+
+                    y -= 44 * Math.abs(
+
+                        Math.sin(
+                            Math.PI * time / 0.4
+                        )
+
+                    );
+
+                }
+
+
+                // Basketball shooting
+
+                else if (time < 2) {
+
+                    const progress =
+                        (time - 0.8) / 1.2;
+
+                    x = 39 + 146 * progress;
+
+                    y = 149
+                        - 30 * progress
+                        - 410 * progress
+                        * (1 - progress);
+
+                }
+
+
+                // Ball passing through the hoop
+
+                else {
+
+                    const progress =
+                        time - 2;
+
+                    x = 185;
+
+                    y = 119
+                        + 366 * progress
+                        + 300 * progress * progress;
+
+
+                    // Net movement
+
+                    if (cycle !== lastCycle) {
+
+                        lastCycle = cycle;
+
+                        if (net.animate) {
+
+                            net.animate(
+
+                                [
+
+                                    {
+                                        transform:
+                                            "scaleY(1)"
+                                    },
+
+                                    {
+                                        transform:
+                                            "scaleY(1.32)"
+                                    },
+
+                                    {
+                                        transform:
+                                            "scaleY(0.92)"
+                                    },
+
+                                    {
+                                        transform:
+                                            "scaleY(1)"
+                                    }
+
+                                ],
+
+                                {
+
+                                    duration: 420,
+
+                                    easing:
+                                        "ease-out"
+
+                                }
+
+                            );
+
+                        }
+
+                    }
+
+                }
+
+
+                basketball.setAttribute(
+
+                    "transform",
+
+                    "translate(" + x
+                    + " " + y + ")"
+
+                );
+
+
+                requestAnimationFrame(
+                    animate
+                );
+
+            }
+
+
+            requestAnimationFrame(
+                animate
+            );
+
+        }
+
+
+        // ====================================
+        // CONFETTI ANIMATION
+        // ====================================
+
+        function createConfetti() {
+
+            const colors = [
+
+                "#0B294B",
+
+                "#FFFFFF",
+
+                "#FF812C",
+
+                "#3478AC",
+
+                "#87C7EF",
+
+                "#FFD166"
+
+            ];
+
+
+            for (
+                let i = 0;
+                i < confettiAmount;
+                i++
+            ) {
+
+                const piece =
+                    document.createElement("div");
+
+                piece.classList.add("confetti");
+
+
+                const randomColor =
+
+                    colors[
+
+                        Math.floor(
+                            Math.random()
+                            * colors.length
+                        )
+
+                    ];
+
+
+                piece.style.backgroundColor =
+                    randomColor;
+
+                piece.style.left =
+                    Math.random() * 100 + "%";
+
+                piece.style.width =
+                    Math.random() * 7 + 5 + "px";
+
+                piece.style.height =
+                    Math.random() * 10 + 7 + "px";
+
+
+                if (Math.random() > 0.5) {
+
+                    piece.style.borderRadius =
+                        "50%";
+
+                }
+
+
+                document.body.appendChild(piece);
+
+
+                if (!piece.animate) {
+
+                    piece.remove();
+
+                    continue;
+
+                }
+
+
+                const horizontalMovement =
+
+                    Math.random() * 200 - 100;
+
+
+                const animation = piece.animate(
+
+                    [
+
+                        {
+
+                            transform:
+                                "translate(0, 0) rotate(0deg)",
+
+                            opacity: 1
+
+                        },
+
+                        {
+
+                            transform:
+                                "translate("
+                                + horizontalMovement
+                                + "px, 110vh) rotate(720deg)",
+
+                            opacity: 0.5
+
+                        }
+
+                    ],
+
+                    {
+
+                        duration:
+                            Math.random() * 2000
+                            + 2200,
+
+                        delay:
+                            Math.random() * 800,
+
+                        easing: "linear"
+
+                    }
+
+                );
+
+
+                animation.onfinish = function () {
+
+                    piece.remove();
+
+                };
+
+            }
+
+        }
+
+
+        // ====================================
+        // LIVE EVENT COUNTDOWN
+        // ====================================
+
+        function startCountdown() {
+
+            const countdown =
+                document.getElementById(
+                    "countdown"
+                );
+
+            let countdownInterval;
+
+
+            function updateCountdown() {
+
+                const now = Date.now();
+
+                const distance =
+                    eventDate - now;
+
+
+                if (distance <= 0) {
+
+                    clearInterval(
+                        countdownInterval
+                    );
+
+                    const endOfEventDay =
+                        new Date(
+                            "2027-02-01T00:00:00+08:00"
+                        ).getTime();
+
+
+                    if (now < endOfEventDay) {
+
+                        countdown.innerHTML =
+
+                            "<strong>" +
+                            "IT'S GAME DAY! 🏀" +
+                            "</strong>";
+
+                    }
+
+                    else {
+
+                        countdown.innerHTML =
+
+                            "<strong>" +
+                            "Thank you for celebrating with us!" +
+                            "</strong>";
+
+                    }
+
+                    return;
+
+                }
+
+
+                const days = Math.floor(
+
+                    distance /
+                    (1000 * 60 * 60 * 24)
+
+                );
+
+
+                const hours = Math.floor(
+
+                    (distance %
+                    (1000 * 60 * 60 * 24))
+
+                    / (1000 * 60 * 60)
+
+                );
+
+
+                const minutes = Math.floor(
+
+                    (distance %
+                    (1000 * 60 * 60))
+
+                    / (1000 * 60)
+
+                );
+
+
+                const seconds = Math.floor(
+
+                    (distance %
+                    (1000 * 60))
+
+                    / 1000
+
+                );
+
+
+                document.getElementById(
+                    "days"
+                ).textContent =
+
+                    String(days).padStart(2, "0");
+
+
+                document.getElementById(
+                    "hours"
+                ).textContent =
+
+                    String(hours).padStart(2, "0");
+
+
+                document.getElementById(
+                    "minutes"
+                ).textContent =
+
+                    String(minutes).padStart(2, "0");
+
+
+                document.getElementById(
+                    "seconds"
+                ).textContent =
+
+                    String(seconds).padStart(2, "0");
+
+            }
+
+
+            countdownInterval = setInterval(
+
+                updateCountdown,
+
+                1000
+
+            );
+
+
+            updateCountdown();
+
+        }
+
+
+        // ====================================
+        // SCROLL REVEAL ANIMATION
+        // ====================================
+
+        function initializeScrollAnimations() {
+
+            const elements =
+                document.querySelectorAll(
+                    ".reveal"
+                );
+
+
+            if (
+
+                !("IntersectionObserver" in window)
+
+                || reducedMotion
+
+            ) {
+
+                elements.forEach(function (element) {
+
+                    element.classList.add(
+                        "active"
+                    );
+
+                });
+
+                return;
+
+            }
+
+
+            const observer =
+                new IntersectionObserver(
+
+                    function (entries) {
+
+                        entries.forEach(
+
+                            function (entry) {
+
+                                if (
+                                    entry.isIntersecting
+                                ) {
+
+                                    entry.target
+                                        .classList
+                                        .add("active");
+
+
+                                    observer.unobserve(
+                                        entry.target
+                                    );
+
+                                }
+
+                            }
+
+                        );
+
+                    },
+
+                    {
+
+                        threshold: 0.1,
+
+                        rootMargin:
+                            "0px 0px -20px 0px"
+
+                    }
+
+                );
+
+
+            elements.forEach(function (element) {
+
+                observer.observe(element);
+
+            });
+
+        }
+
+    </script>
+
+</body>
+
+</html>
