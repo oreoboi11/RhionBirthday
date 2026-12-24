@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
 
 <meta charset="UTF-8">
@@ -15,7 +14,7 @@ content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="description"
 content="Join us as we celebrate Rhion Dwayne Bautista's first birthday on January 31, 2027!">
 
-<!-- FACEBOOK AND MESSENGER PREVIEW -->
+<!-- FACEBOOK AND MESSENGER THUMBNAIL -->
 
 <meta property="og:type" content="website">
 
@@ -35,9 +34,7 @@ content="https://oreoboi11.github.io/RhionBirthday/rhion-preview.jpg">
 content="https://oreoboi11.github.io/RhionBirthday/rhion-preview.jpg">
 
 <meta property="og:image:type" content="image/jpeg">
-
 <meta property="og:image:width" content="1200">
-
 <meta property="og:image:height" content="630">
 
 <meta property="og:image:alt"
@@ -74,9 +71,9 @@ rel="stylesheet">
 
 <style>
 
-/* ============================
+/* =================================
    GLOBAL DESIGN
-============================ */
+================================= */
 
 :root{
     --navy:#040e23;
@@ -139,9 +136,9 @@ img{
     text-align:center;
 }
 
-/* ============================
+/* =================================
    SPACE BACKGROUND
-============================ */
+================================= */
 
 .space-background{
     position:absolute;
@@ -239,9 +236,9 @@ img{
 
 }
 
-/* ============================
+/* =================================
    OPENING COVER
-============================ */
+================================= */
 
 #cover{
     position:relative;
@@ -506,9 +503,9 @@ img{
 
 }
 
-/* ============================
+/* =================================
    CINEMATIC OPENING
-============================ */
+================================= */
 
 #cinematic{
     position:fixed;
@@ -586,9 +583,9 @@ img{
     opacity:0;
 }
 
-/* ============================
+/* =================================
    MAIN INVITATION
-============================ */
+================================= */
 
 #mainInvitation{
     padding:38px 0 0;
@@ -644,9 +641,9 @@ img{
     color:white;
 }
 
-/* ============================
-   ANIMATED BASKETBALL HOOP
-============================ */
+/* =================================
+   ANIMATED BASKETBALL
+================================= */
 
 .court{
     width:100%;
@@ -674,9 +671,9 @@ img{
 
 }
 
-/* ============================
+/* =================================
    BIRTHDAY PASS
-============================ */
+================================= */
 
 .ticket{
     width:91%;
@@ -841,9 +838,9 @@ img{
     margin:0;
 }
 
-/* ============================
+/* =================================
    COUNTDOWN
-============================ */
+================================= */
 
 .section-title{
     font-family:'Anton',Impact,sans-serif;
@@ -903,9 +900,9 @@ img{
     color:var(--orange);
 }
 
-/* ============================
+/* =================================
    SPACE DIVIDER
-============================ */
+================================= */
 
 .horizon{
     position:relative;
@@ -927,12 +924,12 @@ img{
         inset 0 10px 35px #168cf74d;
 }
 
-/* ============================
+/* =================================
    GAME DAY COLORS
-============================ */
+================================= */
 
 .dress-code{
-    padding:8px 22px 35px;
+    padding:8px 22px 45px;
 }
 
 .swatches{
@@ -978,108 +975,298 @@ img{
     margin:0;
 }
 
-/* ============================
-   GIFT IDEAS
-============================ */
+/* =================================
+   INTERACTIVE GIFT IDEAS
+================================= */
 
-.gift-section{
-    margin:0 5% 35px;
-    padding:28px 15px;
-    border-radius:24px;
-    border:1px solid #28547f;
-    background:linear-gradient(
-        150deg,
-        #0e2e52,
-        #071a35
-    );
-    box-shadow:0 12px 30px #00000025;
+#rhGifts{
+    margin:0 5% 40px;
+    color:white;
+    text-align:center;
 }
 
-.gift-icon{
+.gift-main-icon{
+    width:64px;
+    height:64px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin:0 auto 15px;
+    border-radius:50%;
+    background:linear-gradient(
+        145deg,
+        #164477,
+        #081d3b
+    );
+    border:1px solid #3d6d9e;
     color:var(--orange);
-    font-size:38px;
-    display:block;
-    margin-bottom:12px;
+    font-size:29px;
+    box-shadow:0 0 25px #178dff25;
     animation:float 3s ease-in-out infinite;
 }
 
-.gift-message{
-    color:#dcecff;
+.gift-description{
     font-size:14px;
     line-height:1.8;
-    max-width:310px;
-    margin:0 auto 23px;
+    color:#d9eaff;
+    max-width:330px;
+    margin:0 auto 18px;
 }
 
-.gift-subtitle{
-    font-size:13px;
-    letter-spacing:3px;
-    text-transform:uppercase;
-    color:#ffad60;
-    font-weight:700;
-    margin-bottom:18px;
-}
-
-.gift-grid{
-    display:grid;
-    grid-template-columns:repeat(2,minmax(0,1fr));
-    gap:11px;
-}
-
-.gift-card{
+.gift-hint{
+    font-size:12px;
+    color:#8adfff;
     display:flex;
-    flex-direction:column;
     align-items:center;
     justify-content:center;
-    min-height:145px;
-    padding:19px 8px;
-    background:#05162e;
-    border:1px solid #23476e;
+    gap:7px;
+    margin:0 0 20px;
+}
+
+.gift-hint i{
+    font-size:17px;
+    animation:tapHint 1.8s ease infinite;
+}
+
+@keyframes tapHint{
+
+    0%,100%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-4px);
+    }
+
+}
+
+.gift-item{
+    position:relative;
+    margin:12px 0;
+    text-align:left;
+    border:1px solid #305785;
     border-radius:17px;
-    transition:.3s;
+    background:linear-gradient(
+        110deg,
+        #10335d,
+        #071932
+    );
+    overflow:hidden;
+    transition:
+        border-color .3s,
+        box-shadow .3s,
+        background .3s;
 }
 
-.gift-card:active{
-    transform:scale(.96);
+.gift-item.active{
+    border-color:#ffa44b;
+    background:linear-gradient(
+        135deg,
+        #123b68,
+        #081a34
+    );
+    box-shadow:0 8px 30px #00000025;
 }
 
-.gift-card svg{
-    width:46px;
-    height:46px;
-    margin-bottom:13px;
-    stroke:#ff9d46;
-    stroke-width:1.7;
+.gift-button{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    width:100%;
+    padding:15px 13px;
+    background:none;
+    border:none;
+    color:white;
+    text-align:left;
+    font-family:'Poppins',sans-serif;
+    font-size:clamp(14px,4vw,17px);
+    font-weight:600;
+    line-height:1.4;
+    transition:background .25s;
+}
+
+.gift-button:active{
+    background:#ffffff09;
+}
+
+.gift-button:focus-visible{
+    outline:3px solid #89e1ff;
+    outline-offset:-4px;
+}
+
+.gift-category-icon{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:#07192f;
+    border-radius:12px;
+    width:44px;
+    height:44px;
+    flex-shrink:0;
+    transition:
+        transform .35s,
+        background .35s;
+}
+
+.gift-category-icon svg{
+    width:29px;
+    height:29px;
+    stroke:#ffab56;
+    stroke-width:1.8;
     stroke-linecap:round;
     stroke-linejoin:round;
     fill:none;
 }
 
-.gift-card h3{
-    color:white;
-    font-size:14px;
-    font-weight:600;
-    line-height:1.5;
+.gift-item.active .gift-category-icon{
+    transform:rotate(-9deg) scale(1.08);
+    background:#ff942520;
+}
+
+.gift-chevron{
+    flex-shrink:0;
+    margin-left:auto;
+    margin-right:3px;
+    font-size:19px;
+    color:#80d6ff;
+    transition:
+        transform .4s ease,
+        color .3s;
+}
+
+.gift-item.active .gift-chevron{
+    transform:rotate(180deg);
+    color:#ffa44b;
+}
+
+.gift-content{
+    display:grid;
+    grid-template-rows:0fr;
+    opacity:0;
+    transition:
+        grid-template-rows .4s ease,
+        opacity .35s ease;
+}
+
+.gift-item.active .gift-content{
+    grid-template-rows:1fr;
+    opacity:1;
+}
+
+.gift-content-inner{
+    overflow:hidden;
+    min-height:0;
+}
+
+.gift-content-body{
+    margin:0 16px;
+    padding:13px 0 17px;
+    border-top:1px solid #395775;
+}
+
+.gift-content-body p{
+    font-size:13px;
+    line-height:1.75;
+    color:#bbd9fa;
+    margin:0 0 10px;
+}
+
+.gift-list{
+    list-style:none;
+    padding:0;
     margin:0;
 }
 
-.gift-card small{
-    display:block;
-    color:#9edbff;
-    font-size:12px;
-    margin-top:4px;
+.gift-list li{
+    display:flex;
+    align-items:flex-start;
+    gap:11px;
+    font-size:14px;
+    line-height:1.65;
+    color:#e6f1ff;
+    padding:7px 0;
+    opacity:0;
+    transform:translateY(-7px);
+}
+
+.gift-list li::before{
+    content:"";
+    width:6px;
+    height:6px;
+    border-radius:50%;
+    background:#ff9f42;
+    flex-shrink:0;
+    margin-top:8px;
+    box-shadow:0 0 8px #ff9f4255;
+}
+
+.gift-item.active .gift-list li{
+    animation:giftSlide .35s ease forwards;
+    animation-delay:calc(var(--i) * 65ms);
+}
+
+@keyframes giftSlide{
+
+    from{
+        opacity:0;
+        transform:translateY(-7px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+.gift-highlight{
+    color:#ffb467;
+    font-weight:600;
+}
+
+.gift-size{
+    display:inline-block;
+    margin:3px 4px 0 0;
+    padding:3px 10px;
+    border-radius:6px;
+    color:#ffb467;
+    background:#ff93251c;
+    border:1px solid #ff93254d;
+    font-size:11px;
+    font-weight:600;
 }
 
 .gift-note{
-    color:#bfd5ec;
+    color:#bdd5eb;
     font-size:12px;
     line-height:1.8;
+    margin:20px auto 0;
+    max-width:320px;
     font-style:italic;
-    margin:20px 5px 0;
 }
 
-/* ============================
+.monetary-message{
+    text-align:center;
+    padding:8px 7px 5px;
+}
+
+.monetary-message i{
+    color:#ffad61;
+    font-size:26px;
+    display:block;
+    margin-bottom:9px;
+}
+
+.monetary-message p{
+    font-size:14px;
+    line-height:1.8;
+    margin:0;
+    color:#e0edff;
+}
+
+/* =================================
    BIRTHDAY CAKE
-============================ */
+================================= */
 
 .cake-section{
     width:100%;
@@ -1105,9 +1292,9 @@ img{
     z-index:-1;
 }
 
-/* ============================
+/* =================================
    FOOTER
-============================ */
+================================= */
 
 footer{
     padding:20px 25px 45px;
@@ -1163,9 +1350,9 @@ footer p{
     color:white;
 }
 
-/* ============================
-   SCROLL REVEAL
-============================ */
+/* =================================
+   SCROLL ANIMATIONS
+================================= */
 
 .reveal{
     opacity:0;
@@ -1180,10 +1367,6 @@ footer p{
     transform:translateY(0);
 }
 
-/* ============================
-   CONFETTI
-============================ */
-
 .confetti{
     position:fixed;
     top:-15px;
@@ -1194,9 +1377,9 @@ footer p{
     pointer-events:none;
 }
 
-/* ============================
+/* =================================
    MOBILE OPTIMIZATION
-============================ */
+================================= */
 
 @media(max-width:350px){
 
@@ -1222,12 +1405,28 @@ footer p{
         font-size:12px;
     }
 
-    .gift-card h3{
-        font-size:13px;
-    }
-
     .event-date{
         font-size:21px;
+    }
+
+    .gift-button{
+        padding:13px 10px;
+        font-size:13px;
+        gap:9px;
+    }
+
+    .gift-category-icon{
+        width:37px;
+        height:37px;
+    }
+
+    .gift-category-icon svg{
+        width:25px;
+        height:25px;
+    }
+
+    .gift-list li{
+        font-size:13px;
     }
 
 }
@@ -1242,7 +1441,8 @@ footer p{
         scroll-behavior:auto!important;
     }
 
-    .reveal{
+    .reveal,
+    .gift-list li{
         opacity:1;
         transform:none;
     }
@@ -1255,9 +1455,7 @@ footer p{
 
 <body>
 
-<!-- ============================
-     BACKGROUND MUSIC
-============================= -->
+<!-- BACKGROUND MUSIC -->
 
 <audio id="birthdayMusic" loop preload="auto">
 
@@ -1265,9 +1463,7 @@ footer p{
 
 </audio>
 
-<!-- ============================
-     BASKETBALL GRAPHICS
-============================= -->
+<!-- BASKETBALL GRAPHICS -->
 
 <svg xmlns="http://www.w3.org/2000/svg"
 width="0"
@@ -1281,9 +1477,7 @@ aria-hidden="true">
     cx="30%" cy="25%" r="80%">
 
         <stop offset="0%" stop-color="#ffc16d"/>
-
         <stop offset="60%" stop-color="#ff8a26"/>
-
         <stop offset="100%" stop-color="#cb4b0a"/>
 
     </radialGradient>
@@ -1320,9 +1514,7 @@ aria-hidden="true">
         transform="rotate(-20 50 33)"/>
 
         <g transform="translate(50 32) rotate(25)">
-
             <use href="#basketball"/>
-
         </g>
 
         <path d="M7 48Q31 53 72 31Q96 18 93 17"
@@ -1337,9 +1529,9 @@ aria-hidden="true">
 
 </svg>
 
-<!-- ============================
+<!-- =================================
      CINEMATIC OPENING
-============================= -->
+================================== -->
 
 <div id="cinematic" hidden aria-hidden="true">
 
@@ -1442,7 +1634,7 @@ aria-hidden="true">
 
             </g>
 
-            <!-- BASKETBALL COURT -->
+            <!-- COURT -->
 
             <path d="M0 411H360V580H0Z"
             fill="url(#floorGradient)"/>
@@ -1472,7 +1664,7 @@ aria-hidden="true">
 
             </g>
 
-            <!-- BACKBOARD -->
+            <!-- BACKBOARD AND NET -->
 
             <g fill="none"
             stroke="white"
@@ -1488,8 +1680,6 @@ aria-hidden="true">
 
                 <path d="M210 312V274H270V312"/>
 
-                <!-- NET -->
-
                 <path id="cinemaNet"
                 stroke-width="2.2"
                 d="
@@ -1503,8 +1693,6 @@ aria-hidden="true">
 
             </g>
 
-            <!-- BACK RIM -->
-
             <ellipse cx="240"
             cy="312"
             rx="35"
@@ -1512,8 +1700,6 @@ aria-hidden="true">
             fill="none"
             stroke="#ff842b"
             stroke-width="4"/>
-
-            <!-- BALL SHADOW -->
 
             <ellipse id="ballShadow"
             cx="62"
@@ -1523,16 +1709,12 @@ aria-hidden="true">
             fill="#020713"
             opacity=".7"/>
 
-            <!-- ANIMATED BALL -->
-
             <g id="cinemaBall"
             transform="translate(62 430)">
 
                 <use href="#basketball"/>
 
             </g>
-
-            <!-- FRONT RIM -->
 
             <path d="M205 312Q240 322 275 312"
             stroke="#ff8023"
@@ -1548,9 +1730,9 @@ aria-hidden="true">
 
 </div>
 
-<!-- ============================
+<!-- =================================
      INVITATION CONTAINER
-============================= -->
+================================== -->
 
 <div class="invitation">
 
@@ -1569,35 +1751,25 @@ aria-hidden="true">
     <section id="cover">
 
         <svg class="logo" aria-hidden="true">
-
             <use href="#planetLogo"/>
-
         </svg>
 
         <div class="brand">
-
             TEAM BAUTISTA
-
         </div>
 
         <div class="hero-title">
 
             <h1>
-
                 RHION
-
                 <br>
-
                 TURNS <span>ONE</span>
-
             </h1>
 
         </div>
 
         <p class="baby-name">
-
             Rhion Dwayne Bautista
-
         </p>
 
         <div class="hero-photo">
@@ -1611,9 +1783,7 @@ aria-hidden="true">
         <div class="cover-bottom">
 
             <div class="event-date">
-
                 Sunday, January 31, 2027
-
             </div>
 
             <button class="open-button"
@@ -1639,15 +1809,11 @@ aria-hidden="true">
         <section class="introduction" id="top">
 
             <svg class="logo" aria-hidden="true">
-
                 <use href="#planetLogo"/>
-
             </svg>
 
             <div class="monogram">
-
                 RDB
-
             </div>
 
             <h2 id="welcomeTitle" tabindex="-1">
@@ -1668,7 +1834,7 @@ aria-hidden="true">
 
         </section>
 
-        <!-- BASKETBALL ANIMATION -->
+        <!-- ANIMATED BASKETBALL HOOP -->
 
         <svg viewBox="0 0 360 187"
         class="court"
@@ -1714,9 +1880,7 @@ aria-hidden="true">
             transform="translate(39 149)">
 
                 <g id="spin">
-
                     <use href="#basketball"/>
-
                 </g>
 
             </g>
@@ -1746,9 +1910,7 @@ aria-hidden="true">
             </div>
 
             <div class="pass-number">
-
                 TEAM BAUTISTA • 01
-
             </div>
 
             <div class="details">
@@ -1756,15 +1918,11 @@ aria-hidden="true">
                 <div class="detail-row">
 
                     <div class="detail-label">
-
                         Event Date
-
                     </div>
 
                     <div class="detail-value">
-
                         January 31, 2027
-
                     </div>
 
                 </div>
@@ -1772,15 +1930,11 @@ aria-hidden="true">
                 <div class="detail-row">
 
                     <div class="detail-label">
-
                         Time
-
                     </div>
 
                     <div class="detail-value">
-
                         12:30 PM
-
                     </div>
 
                 </div>
@@ -1788,18 +1942,12 @@ aria-hidden="true">
                 <div class="detail-row">
 
                     <div class="detail-label">
-
                         Venue
-
                     </div>
 
                     <div class="detail-value">
 
-                        <strong>
-
-                            Barangay 623 Hall
-
-                        </strong>
+                        <strong>Barangay 623 Hall</strong>
 
                         <br>
 
@@ -1836,9 +1984,7 @@ aria-hidden="true">
             <div class="barcode"></div>
 
             <p class="ticket-code">
-
                 RDB • 01312027 • 01
-
             </p>
 
         </section>
@@ -1860,65 +2006,33 @@ aria-hidden="true">
 
                 <div class="time-box">
 
-                    <span class="time-number" id="days">
+                    <span class="time-number" id="days">00</span>
 
-                        00
-
-                    </span>
-
-                    <span class="time-label">
-
-                        Days
-
-                    </span>
+                    <span class="time-label">Days</span>
 
                 </div>
 
                 <div class="time-box">
 
-                    <span class="time-number" id="hours">
+                    <span class="time-number" id="hours">00</span>
 
-                        00
-
-                    </span>
-
-                    <span class="time-label">
-
-                        Hours
-
-                    </span>
+                    <span class="time-label">Hours</span>
 
                 </div>
 
                 <div class="time-box">
 
-                    <span class="time-number" id="minutes">
+                    <span class="time-number" id="minutes">00</span>
 
-                        00
-
-                    </span>
-
-                    <span class="time-label">
-
-                        Minutes
-
-                    </span>
+                    <span class="time-label">Minutes</span>
 
                 </div>
 
                 <div class="time-box">
 
-                    <span class="time-number" id="seconds">
+                    <span class="time-number" id="seconds">00</span>
 
-                        00
-
-                    </span>
-
-                    <span class="time-label">
-
-                        Seconds
-
-                    </span>
+                    <span class="time-label">Seconds</span>
 
                 </div>
 
@@ -1975,190 +2089,512 @@ aria-hidden="true">
 
         </section>
 
-        <!-- GIFT IDEAS -->
+        <!-- =================================
+             INTERACTIVE GIFT IDEAS
+        ================================== -->
 
-        <section class="gift-section reveal">
+        <section id="rhGifts"
+        class="reveal"
+        aria-labelledby="giftHeading">
 
-            <i class="bi bi-gift-fill gift-icon"></i>
+            <div class="gift-main-icon">
 
-            <h2 class="section-title">
+                <i class="bi bi-gift-fill"></i>
+
+            </div>
+
+            <h2 class="section-title" id="giftHeading">
 
                 Gift <span>Ideas</span>
 
             </h2>
 
-            <p class="gift-message">
+            <p class="gift-description">
 
                 Your presence is already the greatest
-                gift we could ask for.
-
-                If you'd like to bring something
-                for our little MVP, here are a few
-                things he could use.
+                gift we could ask for. If you'd like
+                to bring something special for our
+                little MVP, here are a few thoughtful
+                ideas.
 
             </p>
 
-            <h3 class="gift-subtitle">
+            <div class="gift-hint">
 
-                Baby Essentials
+                <i class="bi bi-hand-index-thumb"></i>
 
-            </h3>
+                Tap a category for specific gift ideas.
 
-            <div class="gift-grid">
+            </div>
 
-                <!-- KLEEFANT WIPES -->
+            <!-- 01 EDUCATIONAL TOYS -->
 
-                <div class="gift-card">
+            <div class="gift-item">
 
-                    <svg viewBox="0 0 40 40"
-                    aria-hidden="true">
+                <button class="gift-button"
+                type="button"
+                aria-expanded="false"
+                aria-controls="gift-toys">
 
-                        <rect x="3"
-                        y="15"
-                        width="34"
-                        height="20"
-                        rx="5"/>
+                    <span class="gift-category-icon">
 
-                        <path d="M11 15L15 5L29 8L25 15"/>
+                        <svg viewBox="0 0 30 30"
+                        aria-hidden="true">
 
-                        <path d="M12 21H28"/>
+                            <rect x="3"
+                            y="15"
+                            width="10"
+                            height="10"
+                            rx="1"/>
 
-                        <path d="M15 26H25"/>
+                            <path d="M16 25H26L21 15Z"/>
 
-                        <path d="M18 5L22 12"/>
+                            <circle cx="13"
+                            cy="8"
+                            r="5"/>
 
-                    </svg>
+                            <path d="M7 18V22M9 18V22"/>
 
-                    <h3>
+                        </svg>
 
-                        Kleefant Wipes
+                    </span>
 
-                    </h3>
+                    <span>Educational Toys</span>
 
-                </div>
+                    <i class="bi bi-chevron-down gift-chevron"
+                    aria-hidden="true"></i>
 
-                <!-- HUGGIES DIAPERS -->
+                </button>
 
-                <div class="gift-card">
+                <div class="gift-content"
+                id="gift-toys"
+                aria-hidden="true">
 
-                    <svg viewBox="0 0 40 40"
-                    aria-hidden="true">
+                    <div class="gift-content-inner">
 
-                        <path d="
-                        M4 7H36V17
-                        Q36 34 20 34
-                        Q4 34 4 17Z"/>
+                        <div class="gift-content-body">
 
-                        <path d="M4 13H36"/>
+                            <p>
 
-                        <path d="M4 18Q15 18 15 33"/>
+                                Little discoveries for a curious
+                                mind. Toys suitable for Rhion's
+                                age would be appreciated.
 
-                        <path d="M36 18Q25 18 25 33"/>
+                            </p>
 
-                        <path d="M8 7V13M32 7V13"/>
+                            <ul class="gift-list">
 
-                        <path d="
-                        M20 21
-                        C15 16 13 23 20 27
-                        C27 23 25 16 20 21Z"/>
+                                <li style="--i:0">
+                                    Stacking cups or nesting rings
+                                </li>
 
-                    </svg>
+                                <li style="--i:1">
+                                    Shape sorters with large pieces
+                                </li>
 
-                    <h3>
+                                <li style="--i:2">
+                                    Soft building blocks
+                                </li>
 
-                        Huggies Diapers
+                                <li style="--i:3">
+                                    Activity cubes
+                                </li>
 
-                    </h3>
+                                <li style="--i:4">
+                                    Musical learning toys
+                                </li>
 
-                    <small>
+                                <li style="--i:5">
+                                    Sensory play toys
+                                </li>
 
-                        Large or XL
+                            </ul>
 
-                    </small>
+                            <p class="mt-2 mb-0">
 
-                </div>
+                                <span class="gift-highlight">
+                                    Preferred age range
+                                </span>
 
-                <!-- UNILOVE BABY BATH -->
+                                <br>
 
-                <div class="gift-card">
+                                <span class="gift-size">
+                                    12 months+
+                                </span>
 
-                    <svg viewBox="0 0 40 40"
-                    aria-hidden="true">
+                            </p>
 
-                        <rect x="10"
-                        y="13"
-                        width="20"
-                        height="24"
-                        rx="5"/>
+                        </div>
 
-                        <path d="M17 13V8H23V13"/>
-
-                        <path d="M20 8V4"/>
-
-                        <path d="M14 4H27L31 7"/>
-
-                        <path d="
-                        M20 19
-                        C16 24 15 26 17 29
-                        C19 32 23 31 24 28
-                        C25 25 22 22 20 19Z"/>
-
-                        <circle cx="33" cy="16" r="2"/>
-
-                        <circle cx="7" cy="9" r="2"/>
-
-                    </svg>
-
-                    <h3>
-
-                        Unilove
-
-                        <br>
-
-                        Baby Bath
-
-                    </h3>
+                    </div>
 
                 </div>
 
-                <!-- SNACKS -->
+            </div>
 
-                <div class="gift-card">
+            <!-- 02 SNACKS -->
 
-                    <svg viewBox="0 0 40 40"
-                    aria-hidden="true">
+            <div class="gift-item">
 
-                        <path d="
-                        M7 4H33
-                        L30 20
-                        L33 36H7
-                        L10 20Z"/>
+                <button class="gift-button"
+                type="button"
+                aria-expanded="false"
+                aria-controls="gift-snacks">
 
-                        <path d="M8 9H32"/>
+                    <span class="gift-category-icon">
 
-                        <path d="M8 31H32"/>
+                        <svg viewBox="0 0 30 30"
+                        aria-hidden="true">
 
-                        <circle cx="20" cy="20" r="7"/>
+                            <path d="
+                            M6 3H24
+                            L22 15
+                            L24 27H6
+                            L8 15Z"/>
 
-                        <circle cx="17" cy="18" r=".8"/>
+                            <path d="M7 7H23"/>
 
-                        <circle cx="23" cy="19" r=".8"/>
+                            <path d="M7 23H23"/>
 
-                        <circle cx="20" cy="23" r=".8"/>
+                            <circle cx="15"
+                            cy="15"
+                            r="4"/>
 
-                    </svg>
+                            <path d="M14 14L16 16"/>
 
-                    <h3>
+                        </svg>
 
-                        Snacks
+                    </span>
 
-                    </h3>
+                    <span>Snacks</span>
 
-                    <small>
+                    <i class="bi bi-chevron-down gift-chevron"
+                    aria-hidden="true"></i>
 
-                        Baby-friendly snacks
+                </button>
 
-                    </small>
+                <div class="gift-content"
+                id="gift-snacks"
+                aria-hidden="true">
+
+                    <div class="gift-content-inner">
+
+                        <div class="gift-content-body">
+
+                            <p>
+
+                                A little treat for our little
+                                champion to enjoy.
+
+                            </p>
+
+                            <ul class="gift-list">
+
+                                <li style="--i:0">
+                                    Baby rice crackers
+                                </li>
+
+                                <li style="--i:1">
+                                    Meltable baby puffs
+                                </li>
+
+                                <li style="--i:2">
+                                    Fruit purée pouches
+                                </li>
+
+                                <li style="--i:3">
+                                    Baby biscuits
+                                </li>
+
+                                <li style="--i:4">
+                                    Baby cereal
+                                </li>
+
+                            </ul>
+
+                            <p class="mt-2 mb-0">
+
+                                Baby-friendly snacks suitable
+                                for a one-year-old are preferred.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- 03 BABY CLOTHES -->
+
+            <div class="gift-item">
+
+                <button class="gift-button"
+                type="button"
+                aria-expanded="false"
+                aria-controls="gift-clothes">
+
+                    <span class="gift-category-icon">
+
+                        <svg viewBox="0 0 30 30"
+                        aria-hidden="true">
+
+                            <path d="
+                            M10 4
+                            Q15 13 20 4
+                            L28 9
+                            L24 16
+                            L21 14
+                            V26H9
+                            V14
+                            L6 16
+                            L2 9Z"/>
+
+                            <path d="M9 22H21"/>
+
+                        </svg>
+
+                    </span>
+
+                    <span>Baby Clothes</span>
+
+                    <i class="bi bi-chevron-down gift-chevron"
+                    aria-hidden="true"></i>
+
+                </button>
+
+                <div class="gift-content"
+                id="gift-clothes"
+                aria-hidden="true">
+
+                    <div class="gift-content-inner">
+
+                        <div class="gift-content-body">
+
+                            <p>
+
+                                Comfortable little outfits for
+                                Rhion's everyday adventures.
+
+                            </p>
+
+                            <ul class="gift-list">
+
+                                <li style="--i:0">
+                                    Cotton T-shirts
+                                </li>
+
+                                <li style="--i:1">
+                                    Comfortable shorts
+                                </li>
+
+                                <li style="--i:2">
+                                    Soft pajamas
+                                </li>
+
+                                <li style="--i:3">
+                                    Sleeveless onesies
+                                </li>
+
+                                <li style="--i:4">
+                                    Non-slip socks
+                                </li>
+
+                                <li style="--i:5">
+                                    Matching shirt and shorts sets
+                                </li>
+
+                            </ul>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- 04 BABY ESSENTIALS -->
+
+            <div class="gift-item">
+
+                <button class="gift-button"
+                type="button"
+                aria-expanded="false"
+                aria-controls="gift-essentials">
+
+                    <span class="gift-category-icon">
+
+                        <svg viewBox="0 0 30 30"
+                        aria-hidden="true">
+
+                            <rect x="7"
+                            y="10"
+                            width="16"
+                            height="17"
+                            rx="3"/>
+
+                            <path d="M12 10V6H18V10"/>
+
+                            <path d="M15 6V3"/>
+
+                            <path d="M10 3H22L24 5"/>
+
+                            <path d="
+                            M15 14
+                            Q8 23 15 23
+                            Q22 23 15 14Z"/>
+
+                        </svg>
+
+                    </span>
+
+                    <span>Baby Essentials</span>
+
+                    <i class="bi bi-chevron-down gift-chevron"
+                    aria-hidden="true"></i>
+
+                </button>
+
+                <div class="gift-content"
+                id="gift-essentials"
+                aria-hidden="true">
+
+                    <div class="gift-content-inner">
+
+                        <div class="gift-content-body">
+
+                            <p>
+
+                                Everyday essentials that help
+                                keep our little MVP clean,
+                                comfortable, and happy.
+
+                            </p>
+
+                            <ul class="gift-list">
+
+                                <li style="--i:0">
+
+                                    <div>
+
+                                        <strong>Kleefant Wipes</strong>
+
+                                    </div>
+
+                                </li>
+
+                                <li style="--i:1">
+
+                                    <div>
+
+                                        <strong>Huggies Diapers</strong>
+
+                                        <br>
+
+                                        <span class="gift-size">
+                                            Large
+                                        </span>
+
+                                        <span class="gift-size">
+                                            XL
+                                        </span>
+
+                                    </div>
+
+                                </li>
+
+                                <li style="--i:2">
+
+                                    <div>
+
+                                        <strong>Unilove Baby Bath</strong>
+
+                                    </div>
+
+                                </li>
+
+                            </ul>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- 05 MONETARY BLESSINGS -->
+
+            <div class="gift-item">
+
+                <button class="gift-button"
+                type="button"
+                aria-expanded="false"
+                aria-controls="gift-money">
+
+                    <span class="gift-category-icon">
+
+                        <svg viewBox="0 0 30 30"
+                        aria-hidden="true">
+
+                            <rect x="3"
+                            y="8"
+                            width="24"
+                            height="17"
+                            rx="2"/>
+
+                            <path d="M3 9L15 18L27 9"/>
+
+                            <path d="M3 25L12 16"/>
+
+                            <path d="M27 25L18 16"/>
+
+                        </svg>
+
+                    </span>
+
+                    <span>Monetary Blessings</span>
+
+                    <i class="bi bi-chevron-down gift-chevron"
+                    aria-hidden="true"></i>
+
+                </button>
+
+                <div class="gift-content"
+                id="gift-money"
+                aria-hidden="true">
+
+                    <div class="gift-content-inner">
+
+                        <div class="gift-content-body">
+
+                            <div class="monetary-message">
+
+                                <i class="bi bi-heart-fill"></i>
+
+                                <p>
+
+                                    Should you wish to give a
+                                    monetary blessing, any amount
+                                    would be sincerely appreciated
+                                    and will go toward Rhion's
+                                    savings and future needs.
+
+                                    <br><br>
+
+                                    Thank you for being part of
+                                    his journey as he grows.
+
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
 
                 </div>
 
@@ -2249,9 +2685,9 @@ aria-hidden="true">
 
 <script>
 
-/* ============================
+/* =================================
    EVENT CONFIGURATION
-============================ */
+================================= */
 
 const CONFIG = {
 
@@ -2271,7 +2707,8 @@ const reduceMotion = window.matchMedia(
     "(prefers-reduced-motion: reduce)"
 ).matches;
 
-const cover = document.getElementById("cover");
+const cover =
+document.getElementById("cover");
 
 const mainInvitation =
 document.getElementById("mainInvitation");
@@ -2285,15 +2722,15 @@ document.getElementById("birthdayMusic");
 const cinematic =
 document.getElementById("cinematic");
 
-let invitationOpened = false;
+let invitationOpened=false;
 
-let musicStarted = false;
+let musicStarted=false;
 
-let mainStarted = false;
+let mainStarted=false;
 
-/* ============================
+/* =================================
    GENERATE SPACE STARS
-============================ */
+================================= */
 
 function generateStars(){
 
@@ -2338,14 +2775,16 @@ function generateStars(){
 
 generateStars();
 
-/* ============================
-   BIRTHDAY MUSIC
-============================ */
+/* =================================
+   BACKGROUND MUSIC
+================================= */
 
 function playBirthdayMusic(){
 
     if(musicStarted){
+
         return;
+
     }
 
     music.volume=CONFIG.musicVolume;
@@ -2397,21 +2836,21 @@ document.addEventListener("pointerdown",function(){
 
 });
 
-/* ============================
-   OPEN INVITATION BUTTON
-============================ */
+/* =================================
+   OPEN INVITATION
+================================= */
 
 openButton.addEventListener("click",function(){
 
     if(invitationOpened){
+
         return;
+
     }
 
     invitationOpened=true;
 
     openButton.disabled=true;
-
-    // Start music on the first click.
 
     playBirthdayMusic();
 
@@ -2430,9 +2869,9 @@ openButton.addEventListener("click",function(){
 
 });
 
-/* ============================
+/* =================================
    CINEMATIC OPENING ANIMATION
-============================ */
+================================= */
 
 function startCinematic(){
 
@@ -2460,8 +2899,6 @@ function startCinematic(){
     const flash=
     document.getElementById("scoreFlash");
 
-    // Fade into the basketball arena.
-
     cinematic.animate(
 
         [
@@ -2484,27 +2921,17 @@ function startCinematic(){
 
     );
 
-    // Arena lights turn on.
-
     lights.animate(
 
         [
 
-            {
-                opacity:0
-            },
+            {opacity:0},
 
-            {
-                opacity:1
-            },
+            {opacity:1},
 
-            {
-                opacity:.65
-            },
+            {opacity:.65},
 
-            {
-                opacity:1
-            }
+            {opacity:1}
 
         ],
 
@@ -2522,34 +2949,23 @@ function startCinematic(){
 
     );
 
-    // Rhion's name appears.
-
     title.animate(
 
         [
 
             {
-
                 opacity:0,
-
                 transform:"scale(.75)"
-
             },
 
             {
-
                 opacity:1,
-
                 transform:"scale(1.06)"
-
             },
 
             {
-
                 opacity:1,
-
                 transform:"scale(1)"
-
             }
 
         ],
@@ -2582,8 +2998,6 @@ function startCinematic(){
 
         if(time<1.2){
 
-            // Basketball dribbles twice.
-
             const progress=(time%.6)/.6;
 
             y-=320*progress*(1-progress);
@@ -2599,8 +3013,6 @@ function startCinematic(){
         }
 
         else if(time<2.2){
-
-            // Basketball shoots toward the hoop.
 
             const progress=time-1.2;
 
@@ -2620,8 +3032,6 @@ function startCinematic(){
 
         else{
 
-            // Basketball goes through the ring.
-
             const progress=time-2.2;
 
             x=240;
@@ -2635,8 +3045,6 @@ function startCinematic(){
             if(!scored){
 
                 scored=true;
-
-                // Net swish animation.
 
                 net.animate(
 
@@ -2670,8 +3078,6 @@ function startCinematic(){
 
                 );
 
-                // Camera flash.
-
                 flash.animate(
 
                     [
@@ -2693,8 +3099,6 @@ function startCinematic(){
                     }
 
                 );
-
-                // Celebrate the successful shot.
 
                 launchConfetti();
 
@@ -2729,9 +3133,9 @@ function startCinematic(){
 
 }
 
-/* ============================
+/* =================================
    FINISH CINEMATIC
-============================ */
+================================= */
 
 function finishCinematic(){
 
@@ -2742,19 +3146,13 @@ function finishCinematic(){
         [
 
             {
-
                 opacity:1,
-
                 transform:"scale(1)"
-
             },
 
             {
-
                 opacity:0,
-
                 transform:"scale(1.08)"
-
             }
 
         ],
@@ -2779,9 +3177,9 @@ function finishCinematic(){
 
 }
 
-/* ============================
+/* =================================
    DISPLAY MAIN INVITATION
-============================ */
+================================= */
 
 function showMainInvitation(){
 
@@ -2832,9 +3230,123 @@ function showMainInvitation(){
 
 }
 
-/* ============================
-   EVENT COUNTDOWN
-============================ */
+/* =================================
+   INTERACTIVE GIFT ACCORDION
+================================= */
+
+const giftItems =
+document.querySelectorAll(".gift-item");
+
+function closeGift(item){
+
+    item.classList.remove("active");
+
+    const button=
+    item.querySelector(".gift-button");
+
+    const content=
+    item.querySelector(".gift-content");
+
+    button.setAttribute(
+        "aria-expanded",
+        "false"
+    );
+
+    content.setAttribute(
+        "aria-hidden",
+        "true"
+    );
+
+}
+
+function openGift(item){
+
+    item.classList.add("active");
+
+    const button=
+    item.querySelector(".gift-button");
+
+    const content=
+    item.querySelector(".gift-content");
+
+    button.setAttribute(
+        "aria-expanded",
+        "true"
+    );
+
+    content.setAttribute(
+        "aria-hidden",
+        "false"
+    );
+
+}
+
+giftItems.forEach(function(item){
+
+    const button=
+    item.querySelector(".gift-button");
+
+    button.addEventListener("click",function(){
+
+        const wasOpen=
+        item.classList.contains("active");
+
+        // Close previously opened categories.
+
+        giftItems.forEach(function(otherItem){
+
+            closeGift(otherItem);
+
+        });
+
+        // Open selected category.
+
+        if(!wasOpen){
+
+            openGift(item);
+
+            // Keep the selected category visible.
+
+            setTimeout(function(){
+
+                if(!item.classList.contains("active")){
+
+                    return;
+
+                }
+
+                const rectangle=
+                item.getBoundingClientRect();
+
+                if(
+                    rectangle.bottom>
+                    window.innerHeight-25 ||
+                    rectangle.top<0
+                ){
+
+                    item.scrollIntoView({
+
+                        behavior:reduceMotion
+                        ? "instant"
+                        : "smooth",
+
+                        block:"nearest"
+
+                    });
+
+                }
+
+            },reduceMotion ? 0 : 420);
+
+        }
+
+    });
+
+});
+
+/* =================================
+   LIVE EVENT COUNTDOWN
+================================= */
 
 const eventTime=
 new Date(CONFIG.eventDate).getTime();
@@ -2939,13 +3451,16 @@ function startCountdown(){
 
 }
 
-/* ============================
+/* =================================
    CONFETTI EXPLOSION
-============================ */
+================================= */
 
 function launchConfetti(){
 
-    if(reduceMotion){
+    if(
+        reduceMotion ||
+        !Element.prototype.animate
+    ){
 
         return;
 
@@ -2954,15 +3469,10 @@ function launchConfetti(){
     const colors=[
 
         "#ff922a",
-
         "#ffffff",
-
         "#67d5ff",
-
         "#2465ad",
-
         "#ffce75",
-
         "#85bfff"
 
     ];
@@ -3047,9 +3557,9 @@ function launchConfetti(){
 
 }
 
-/* ============================
-   MAIN BASKETBALL ANIMATION
-============================ */
+/* =================================
+   BASKETBALL SHOOTING ANIMATION
+================================= */
 
 function startBasketballAnimation(){
 
@@ -3170,9 +3680,9 @@ function startBasketballAnimation(){
 
 }
 
-/* ============================
+/* =================================
    SCROLL REVEAL ANIMATION
-============================ */
+================================= */
 
 function initializeScrollAnimations(){
 
@@ -3239,5 +3749,4 @@ function initializeScrollAnimations(){
 </script>
 
 </body>
-
 </html>
