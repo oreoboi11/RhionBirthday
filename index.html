@@ -860,20 +860,36 @@ img{
 }
 
 
-.arenaBoard{margin:0 5% 32px}
-.cabinet{border-radius:16px;background:linear-gradient(#234874,#081831 50%,#112e50);border:2px solid #5183ac;box-shadow:inset 0 0 0 4px #071326,0 10px 24px #0005;padding:14px 12px 12px}
-.teams{display:grid;grid-template-columns:1fr 54px 1fr;align-items:center;text-transform:uppercase;font:clamp(16px,4.8vw,22px) Anton,Impact,sans-serif;letter-spacing:.5px}
-.teams small,.strip,.unit b{display:block;font:700 10px Arial,sans-serif;letter-spacing:1.5px;color:#9bdcff}
-.teams small{margin-bottom:4px}
-#countdown{background:repeating-linear-gradient(0deg,#040917,#040917 2px,#071020 3px);margin:12px 0;border-radius:8px;border:1px solid #436386;box-shadow:inset 0 3px 12px #000;display:flex;justify-content:center;padding:15px 4px 12px;align-items:center}
-.unit{flex:1;position:relative;min-width:0}
-.unit svg{height:clamp(32px,10vw,48px);width:90%;filter:drop-shadow(0 0 3px currentColor);color:#ffa23c}
-.unit:last-child svg{color:#6bdcff}
-.unit b{font-size:clamp(8px,2.2vw,10px);letter-spacing:1px;color:#d5e7fa;margin-top:9px}
-.unit+.unit:before{content:"";position:absolute;left:-1px;top:22%;width:3px;height:3px;background:#ffa754;box-shadow:0 10px #ffa754}
-.strip{font-size:10px;letter-spacing:1.1px;color:#e6f3ff}
-.game-message{color:#ffad4a;font:24px Anton,Impact,sans-serif;text-transform:uppercase}
-#sideline{position:fixed;top:max(24px,env(safe-area-inset-top));bottom:max(24px,env(safe-area-inset-bottom));width:32px;right:max(0px,calc((100vw - 480px)/2 - 32px));z-index:50;pointer-events:none;filter:drop-shadow(0 1px 2px #0007)}
+
+.boarding{width:86%;margin:0 auto 38px;border-radius:21px;color:#092449;text-align:left;box-shadow:0 14px 32px #02091566;overflow:hidden;background:#fffaf2;mask-image:radial-gradient(circle at 0 calc(100% - 58px),transparent 9px,black 10px),radial-gradient(circle at 100% calc(100% - 58px),transparent 9px,black 10px);mask-composite:intersect}
+.boarding header{position:relative;overflow:hidden;padding:20px 6%;background:radial-gradient(circle at 83% 35%,#1667a8,transparent 42%),linear-gradient(110deg,#0e3066,#051a3a);border-bottom:4px solid #ff912b;color:white}
+.boarding header svg{width:33%;position:absolute;right:-2%;top:10%;height:80%;transform:rotate(-9deg)}
+.boarding small{display:block;font:800 clamp(9px,2.5vw,11px) Arial,sans-serif;letter-spacing:1.3px;color:#416185}
+.boarding header small{color:#9ddeff;letter-spacing:3px;margin-bottom:6px}
+.boarding h2,.orbit h2{font:normal clamp(26px,8.4vw,40px)/1.16 Anton,Impact,sans-serif;text-transform:uppercase;transform:skew(-7deg);margin:0}
+.paper{padding:22px 6% 20px}
+.times{display:grid;grid-template-columns:54% 46%}
+.times>div+div{border-left:1px solid #bdccdb;padding-left:12%}
+.times strong{display:block;font:normal clamp(21px,6.3vw,30px) Anton,Impact,sans-serif;text-transform:uppercase;margin-top:5px}
+.where{margin:17px 0 19px;border-top:1px solid #ccd6df;padding-top:16px;display:flex;align-items:center;gap:12px;font-size:14px;line-height:1.5}
+.where b{font-size:clamp(16px,4.4vw,20px)}
+.boarding nav{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.boarding a{padding:14px 0;text-align:center;border-radius:11px;font:bold clamp(12px,3.5vw,15px) Arial,sans-serif;color:#fff;text-decoration:none;border:1px solid #082650;background:#082650}
+.boarding a+a{background:none;color:#082650}
+.stub{height:58px;border-top:2px dashed #a4b3c4;display:flex;align-items:center;gap:10px;padding:0 7%}
+.stub div{flex:1;height:26px;background:repeating-linear-gradient(90deg,#092449 0 2px,transparent 2px 4px,#092449 4px 8px,transparent 8px 10px,#092449 10px 11px,transparent 11px 14px)}
+.orbit{position:relative;isolation:isolate;padding:0 7% 66px;overflow:hidden;margin-bottom:25px;background:radial-gradient(ellipse at 50% 90%,#175fc990,transparent 70%)}
+.orbit:after{content:"";position:absolute;bottom:-107px;left:-16%;width:132%;height:152px;border-top:2px solid #a9f3ff;border-radius:50%;background:linear-gradient(#147fd3,#041229 26%);box-shadow:0 -4px 20px #209cff, inset 0 4px 11px #70dcff;z-index:-1}
+.orb{width:94px;height:60px;filter:drop-shadow(0 0 10px #ff932657);animation:float 4s infinite ease-in-out}
+.orbit h2{font-size:clamp(23px,7.3vw,35px);margin:7px auto 20px}
+.orbit h2 span{color:#ff9a35}
+#countdown{display:flex;justify-content:center;align-items:center}
+.unit{width:25%;position:relative}
+.unit+.unit:before{content:"";position:absolute;left:0;top:15%;height:65%;width:1px;background:linear-gradient(transparent,#7ddcff,transparent)}
+.unit strong{font:normal clamp(32px,10vw,48px)/1.2 Anton,Impact,sans-serif;display:block;color:white;text-shadow:0 0 15px #6bbdff88}
+.unit b{display:block;letter-spacing:1px;font:700 clamp(8px,2.35vw,11px) Arial,sans-serif;color:#bbe8ff;margin-top:7px}
+.game-message{font-size:20px;font-weight:700;color:white}
+#sideline{position:fixed;top:max(24px,env(safe-area-inset-top));bottom:max(24px,env(safe-area-inset-bottom));width:32px;right:max(-5px,calc((100vw - 480px)/2 - 32px));z-index:50;pointer-events:none;filter:drop-shadow(0 1px 2px #0007)}
 #sideline svg{position:absolute;display:block}
 #sideline .track{position:absolute;inset:10px 15px 22px;background:#698dbb42;border-radius:5px}
 .track div{height:100%;background:#62caff;transform:scaleY(var(--p,0));transform-origin:top}
@@ -2136,118 +2152,21 @@ aria-hidden="true">
 
         <!-- BIRTHDAY PASS -->
 
-        <section class="ticket reveal">
-
-            <div class="ticket-stripes"></div>
-
-            <div class="ticket-title">
-
-                <i class="bi bi-star-fill"></i>
-
-                <h2>Birthday Pass</h2>
-
-                <i class="bi bi-star-fill"></i>
-
-            </div>
-
-            <div class="pass-number">
-
-                TEAM BAUTISTA • 01
-
-            </div>
-
-            <div class="details">
-
-                <div class="detail-row">
-
-                    <div class="detail-label">
-                        Event Date
-                    </div>
-
-                    <div class="detail-value">
-                        January 31, 2027
-                    </div>
-
-                </div>
-
-                <div class="detail-row">
-
-                    <div class="detail-label">
-                        Time
-                    </div>
-
-                    <div class="detail-value">
-                        12:30 PM
-                    </div>
-
-                </div>
-
-                <div class="detail-row">
-
-                    <div class="detail-label">
-                        Venue
-                    </div>
-
-                    <div class="detail-value">
-
-                        <strong>Barangay 623 Hall</strong>
-
-                        <br>
-
-                        Makisig Street
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <a class="map-button"
-            href="https://www.google.com/maps/dir/?api=1&amp;destination=14.5895826,121.0200842"
-            target="_blank"
-            rel="noopener noreferrer">
-
-                <i class="bi bi-geo-alt-fill"></i>
-
-                Get Directions
-
-            </a>
-
-            <a class="map-button street-button"
-            href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;pano=kIjuWNgd2Zv_iTazsMG4hg&amp;heading=70.12&amp;pitch=0.08"
-            target="_blank"
-            rel="noopener noreferrer">
-
-                <i class="bi bi-map"></i>
-
-                View Street View
-
-            </a>
-
-            <div class="barcode"></div>
-
-            <p class="ticket-code">
-
-                RDB • 01312027 • 01
-
-            </p>
-
-        </section>
-
-        <!-- COUNTDOWN -->
-
-        <section class="arenaBoard reveal" aria-label="Game day countdown">
-<h2 class="section-title">Game Day <span>Countdown</span></h2>
-<div class="cabinet">
-<div class="teams"><div><small>HOME</small>Team Bautista</div><svg viewBox="0 0 100 65" aria-hidden="true"><use href="#planetLogo"/></svg><div><small>GUEST</small>All-Stars</div></div>
-<div id="countdown" role="timer"></div>
-<div class="strip">SUN &nbsp;•&nbsp; JAN 31, 2027 &nbsp; / &nbsp; 12:30 PM</div>
+        <section class="boarding reveal" aria-label="Birthday Pass">
+<header><small>TEAM BAUTISTA</small><h2>Birthday Pass</h2><svg aria-hidden="true" viewBox="0 0 100 65"><use href="#planetLogo"/></svg></header>
+<div class="paper">
+<div class="times"><div><small>SUNDAY</small><strong>Jan 31, 2027</strong></div><div><small>PARTY STARTS</small><strong>12:30 PM</strong></div></div>
+<div class="where"><svg width="26" height="32" viewBox="0 0 24 30" fill="none" stroke="#1660a1" stroke-width="2"><path d="M12 28Q2 17 2 11a10 10 0 1 1 20 0Q22 17 12 28Z"/><circle cx="12" cy="11" r="3"/></svg><div><b>Barangay 623 Hall</b><br>Makisig Street</div></div>
+<nav><a href="https://www.google.com/maps/dir/?api=1&amp;destination=14.5895826,121.0200842" target="_blank" rel="noopener">Directions <svg width="10" height="10" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1 11L11 1M2 1H11V10"/></svg></a><a href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;pano=kIjuWNgd2Zv_iTazsMG4hg&amp;heading=70.12&amp;pitch=0.08" target="_blank" rel="noopener">Street View <svg width="10" height="10" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1 11L11 1M2 1H11V10"/></svg></a></nav>
 </div>
+<div class="stub"><div aria-hidden="true"></div><small>RDB • 013127 • 01</small></div>
 </section>
-
-        <div class="horizon"></div>
-
-        <!-- GAME DAY COLORS -->
+<section class="orbit reveal" aria-label="Birthday countdown">
+<svg class="orb" aria-hidden="true" viewBox="0 0 100 65"><use href="#planetLogo"/></svg>
+<h2>Birthday <span>Countdown</span></h2>
+<div id="countdown" role="timer"></div>
+</section>
+<!-- GAME DAY COLORS -->
 
         <section class="dress-code reveal">
 
@@ -3953,15 +3872,10 @@ function formatNumber(number){
 }
 
 const board=document.querySelector('#countdown');
-const patterns=['abcdef','bc','abdeg','abcdg','bcfg','acdfg','acdefg','abc','abcdefg','abcdfg'];
-function digits(value){
- const lines=['M4 2H16','M18 4V16','M18 20V32','M4 34H16','M2 20V32','M2 4V16','M4 18H16'];
- return '<svg aria-hidden="true" viewBox="-1 0 '+(value.length*25-3)+' 36">'+[...value].map((n,i)=>'<g transform="translate('+i*25+' 0)">'+lines.map((path,k)=>'<path d="'+path+'" stroke="currentColor" stroke-width="3.4" opacity="'+(patterns[n].includes('abcdefg'[k])?1:.07)+'"/>').join('')+'</g>').join('')+'</svg>';
-}
 function updateCountdown(){
  const now=Date.now(),left=Math.ceil((eventTime-now)/1000);
  if(left<=0){
-  const text=now<eventEnd?"It’s game day!":"Thank you for celebrating with us!";
+  const text=now<eventEnd?"It’s party time!":"Thank you for celebrating with us!";
   if(board.textContent!==text){board.innerHTML='<div class="game-message">'+text+'</div>';board.setAttribute('aria-label',text)}
   if(now>=eventEnd)clearInterval(countdownInterval);
   return;
@@ -3974,7 +3888,7 @@ function updateCountdown(){
   if(!unit){unit=document.createElement('div');unit.className='unit';board.append(unit)}
   if(unit.dataset.value===v)return;
   unit.dataset.value=v;
-  unit.innerHTML=digits(v)+'<b>'+labels[i].toUpperCase()+'</b>';
+  unit.innerHTML='<strong>'+v+'</strong><b>'+labels[i].toUpperCase()+'</b>';
   if(!reduceMotion)unit.firstChild.animate?.([{opacity:.55,transform:'translateY(-3px)'},{opacity:1,transform:'none'}],200);
  });
 }
