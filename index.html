@@ -1924,7 +1924,7 @@ aria-hidden="true">
 const area=document.querySelector('#wish'),cake=document.querySelector('#cakeTap'),again=document.querySelector('#again'),msg=document.querySelector('#greeting'),initial=msg.textContent;
 cake.onclick=()=>{
  if(cake.disabled)return;
- cake.disabled=true;effect('burst',2500);
+ cake.disabled=true;effect('burst');
  area.classList.add('done');
  msg.textContent='Happy 1st Birthday, Rhion!';
  again.hidden=false;
@@ -1950,7 +1950,7 @@ cake.onclick=()=>{
 again.onclick=()=>{
  cake.querySelectorAll('i').forEach(n=>n.remove());
  area.classList.remove('done');
- document.getElementById('burst').pause();restoreMusic();cake.disabled=false;
+ stopEffect('burst');cake.disabled=false;
  msg.textContent=initial;
  again.hidden=true;
  cake.focus({preventScroll:true});
@@ -2387,7 +2387,7 @@ generateStars();
 
 function playBirthdayMusic(){
 
-    if(musicStarted){
+    if(!music.paused){
 
         return;
 
@@ -2430,7 +2430,7 @@ document.addEventListener("pointerdown",function(){
 
     if(
         invitationOpened &&
-        !musicStarted &&
+
         music.paused
     ){
 
@@ -2453,6 +2453,7 @@ openButton.addEventListener("click",function(){
     }
 
     invitationOpened=true;
+    prepareEffects();
 
     openButton.disabled=true;
 
@@ -2485,7 +2486,7 @@ function startCinematic(){
     const skip=document.getElementById('skipShow');
     skip.hidden=false;
     skip.focus({preventScroll:true});
-    duck(7800);document.getElementById('fans').play().catch(()=>{});
+    effect('fans');
 
     cinematic.style.opacity="1";
 
@@ -2755,7 +2756,7 @@ function endShow(skip){
  clearTimeout(revealTimer);
  document.getElementById('skipShow').hidden=true;
  if(skip){
-  document.getElementById('fans').pause();restoreMusic();
+  stopEffect('fans');
   cinematic.hidden=true;
   document.querySelectorAll('.confetti').forEach(n=>n.remove());
  }else{
@@ -3175,7 +3176,7 @@ giftRail.addEventListener("keydown",function(event){
    GIFT DETAILS POPUP
 ===================================== */
 
-function openGiftDetails(index){effect('soft',600);
+function openGiftDetails(index){effect('soft');
 
     const gift=GIFTS[index];
 
@@ -3581,16 +3582,8 @@ function startCredits(){
  function roll(){
   if(played)return;
   played=true;
-  creditsStarted=true;clearTimeout(duckTimer);end.classList.add('roll');
+  end.classList.add('roll');
   if(!reduceMotion)setTimeout(launchConfetti,1600);
-  const start=performance.now(),initial=music.volume;
-  function fade(time){
-   const p=Math.min(1,Math.max(0,(time-start-1100)/4800));
-   music.volume=initial*(1-p)*(1-p);
-   if(p<1) requestAnimationFrame(fade);
-   else music.pause();
-  }
-  requestAnimationFrame(fade);
  }
  function check(){
   if(end.getBoundingClientRect().top<=innerHeight-Math.min(end.offsetHeight*.7,innerHeight*.75) && !document.querySelector('dialog[open]')){
@@ -3615,22 +3608,40 @@ const styles=[
  ['White','White shirt, denim jeans and sneakers','White blouse, sky blue skirt and sandals','White polo, denim shorts and sneakers']
 ];
 const names=['Men','Women','Kids'];
-let currentLook=0,duckTimer,creditsStarted=false;
-function duck(ms){
- if(creditsStarted)return;
- clearTimeout(duckTimer);
- music.volume=CONFIG.musicVolume*.38;
- duckTimer=setTimeout(restoreMusic,ms);
+let currentLook=0;
+let fxContext;
+const samples={}, playing={}, tokens={};
+function prepareEffects(){
+ const AC=window.AudioContext||window.webkitAudioContext;
+ if(!AC)return;
+ try{
+  if(!fxContext)fxContext=new AC();
+  if(fxContext.state==='suspended')fxContext.resume().catch(()=>{});
+  for(const id of ['fans','burst','soft']){
+   if(samples[id])continue;
+   const data=atob(document.getElementById(id).src.split(',')[1]);
+   const bytes=Uint8Array.from(data,c=>c.charCodeAt(0));
+   samples[id]=fxContext.decodeAudioData(bytes.buffer).catch(()=>null);
+  }
+ }catch(e){console.warn('Sound effects unavailable',e)}
 }
-function restoreMusic(){
- clearTimeout(duckTimer);
- if(!creditsStarted)music.volume=CONFIG.musicVolume;
+function stopEffect(id){
+ tokens[id]=(tokens[id]||0)+1;
+ if(playing[id]){playing[id].stop();delete playing[id]}
 }
-function effect(id,ms){
- const sound=document.getElementById(id);
- sound.currentTime=0;
- sound.play().catch(()=>{});
- duck(ms);
+async function effect(id){
+ stopEffect(id);
+ const request=tokens[id];
+ prepareEffects();
+ const sample=await samples[id];
+ if(!sample||request!==tokens[id])return;
+ const node=fxContext.createBufferSource(),volume=fxContext.createGain();
+ volume.gain.value=id==='soft'?0.55:0.75;
+ node.buffer=sample;
+ node.connect(volume).connect(fxContext.destination);
+ playing[id]=node;
+ node.onended=()=>{if(playing[id]===node)delete playing[id];node.disconnect();volume.disconnect()};
+ node.start();
 }
 function indicate(i){
  currentLook=i;
@@ -3648,7 +3659,7 @@ names.forEach((name,i)=>{
 rail.onscroll=()=>{if(rail.clientWidth)indicate(Math.max(0,Math.min(2,Math.round(rail.scrollLeft/rail.clientWidth))))};
 outfits.querySelectorAll('.fitNav button').forEach((b,i)=>b.onclick=()=>slideTo(currentLook+(i?1:-1)));
 document.querySelectorAll('.swatch').forEach((swatch,row)=>swatch.onclick=()=>{
- effect('soft',600);
+ effect('soft');
  const looks=styles[row];
  document.getElementById('fitTitle').textContent=looks[0]+' outfits';
  rail.innerHTML=names.map((label,col)=>'<article><figure role="img" aria-label="'+label+' outfit" style="background-position:'+col*50+'% '+row*50+'%"></figure>'+looks[col+1]+'</article>').join('');
