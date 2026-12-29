@@ -859,51 +859,30 @@ img{
     color:var(--orange);
 }
 
-.countdown-section{
-    padding:0 18px 40px;
-}
 
-.countdown{
-    display:grid;
-    grid-template-columns:repeat(4,minmax(0,1fr));
-    gap:8px;
-}
-
-.time-box{
-    background:linear-gradient(
-        180deg,
-        #10365f,
-        #071b36
-    );
-    border:1px solid #285783;
-    padding:14px 3px;
-    border-radius:15px;
-}
-
-.time-number{
-    display:block;
-    color:white;
-    font-family:'Anton',Impact,sans-serif;
-    font-size:clamp(26px,8vw,38px);
-    line-height:1;
-    margin-bottom:8px;
-}
-
-.time-label{
-    text-transform:uppercase;
-    font-size:9px;
-    letter-spacing:1px;
-    color:#96d6ff;
-    font-weight:600;
-}
-
-.game-message{
-    grid-column:1/-1;
-    font-size:21px;
-    font-weight:700;
-    color:var(--orange);
-}
-
+.arenaBoard{margin:0 5% 32px}
+.cabinet{border-radius:16px;background:linear-gradient(#234874,#081831 50%,#112e50);border:2px solid #5183ac;box-shadow:inset 0 0 0 4px #071326,0 10px 24px #0005;padding:14px 12px 12px}
+.teams{display:grid;grid-template-columns:1fr 54px 1fr;align-items:center;text-transform:uppercase;font:clamp(16px,4.8vw,22px) Anton,Impact,sans-serif;letter-spacing:.5px}
+.teams small,.strip,.unit b{display:block;font:700 10px Arial,sans-serif;letter-spacing:1.5px;color:#9bdcff}
+.teams small{margin-bottom:4px}
+#countdown{background:repeating-linear-gradient(0deg,#040917,#040917 2px,#071020 3px);margin:12px 0;border-radius:8px;border:1px solid #436386;box-shadow:inset 0 3px 12px #000;display:flex;justify-content:center;padding:15px 4px 12px;align-items:center}
+.unit{flex:1;position:relative;min-width:0}
+.unit svg{height:clamp(32px,10vw,48px);width:90%;filter:drop-shadow(0 0 3px currentColor);color:#ffa23c}
+.unit:last-child svg{color:#6bdcff}
+.unit b{font-size:clamp(8px,2.2vw,10px);letter-spacing:1px;color:#d5e7fa;margin-top:9px}
+.unit+.unit:before{content:"";position:absolute;left:-1px;top:22%;width:3px;height:3px;background:#ffa754;box-shadow:0 10px #ffa754}
+.strip{font-size:10px;letter-spacing:1.1px;color:#e6f3ff}
+.game-message{color:#ffad4a;font:24px Anton,Impact,sans-serif;text-transform:uppercase}
+#sideline{position:fixed;top:max(24px,env(safe-area-inset-top));bottom:max(24px,env(safe-area-inset-bottom));width:32px;right:max(0px,calc((100vw - 480px)/2 - 32px));z-index:50;pointer-events:none;filter:drop-shadow(0 1px 2px #0007)}
+#sideline svg{position:absolute;display:block}
+#sideline .track{position:absolute;inset:10px 15px 22px;background:#698dbb42;border-radius:5px}
+.track div{height:100%;background:#62caff;transform:scaleY(var(--p,0));transform-origin:top}
+.basket,.rim{bottom:0;width:100%}
+.runner{width:20px;left:6px;top:0}
+#sideline.scored .rim{animation:swish .5s ease;transform-origin:50% 46%}
+@keyframes swish{50%{transform:scaleY(1.32)}}
+body:has(dialog[open]) #sideline{visibility:hidden}
+@media(prefers-reduced-motion:reduce){#sideline .runner{display:none}}
 .horizon{
     position:relative;
     height:55px;
@@ -2257,70 +2236,14 @@ aria-hidden="true">
 
         <!-- COUNTDOWN -->
 
-        <section class="countdown-section reveal">
-
-            <h2 class="section-title">
-
-                Game Day <span>Countdown</span>
-
-            </h2>
-
-            <div class="countdown"
-            id="countdown"
-            role="timer"
-            aria-label="Time until the birthday celebration">
-
-                <div class="time-box">
-
-                    <span class="time-number" id="days">
-                        00
-                    </span>
-
-                    <span class="time-label">
-                        Days
-                    </span>
-
-                </div>
-
-                <div class="time-box">
-
-                    <span class="time-number" id="hours">
-                        00
-                    </span>
-
-                    <span class="time-label">
-                        Hours
-                    </span>
-
-                </div>
-
-                <div class="time-box">
-
-                    <span class="time-number" id="minutes">
-                        00
-                    </span>
-
-                    <span class="time-label">
-                        Minutes
-                    </span>
-
-                </div>
-
-                <div class="time-box">
-
-                    <span class="time-number" id="seconds">
-                        00
-                    </span>
-
-                    <span class="time-label">
-                        Seconds
-                    </span>
-
-                </div>
-
-            </div>
-
-        </section>
+        <section class="arenaBoard reveal" aria-label="Game day countdown">
+<h2 class="section-title">Game Day <span>Countdown</span></h2>
+<div class="cabinet">
+<div class="teams"><div><small>HOME</small>Team Bautista</div><svg viewBox="0 0 100 65" aria-hidden="true"><use href="#planetLogo"/></svg><div><small>GUEST</small>All-Stars</div></div>
+<div id="countdown" role="timer"></div>
+<div class="strip">SUN &nbsp;•&nbsp; JAN 31, 2027 &nbsp; / &nbsp; 12:30 PM</div>
+</div>
+</section>
 
         <div class="horizon"></div>
 
@@ -2474,7 +2397,7 @@ aria-hidden="true">
 <h2 class="section-title">Make a <span>Wish</span></h2>
 <p id="greeting" role="status">Tap the candle to make a wish for Rhion!</p>
 <button id="cakeTap" type="button" aria-label="Blow out Rhion’s candle">
-<img src="./cake.webp" alt="Blue basketball cake with a number one candle">
+<img src="./cake.webp" width="1672" height="941" alt="Blue basketball cake with a number one candle">
 <span class="wick"></span><span class="fire"></span>
 </button>
 <button type="button" id="again" hidden>↻ Light the candle again</button>
@@ -2484,7 +2407,7 @@ aria-hidden="true">
 #greeting{margin:0 12px 18px;color:#cdeaff;font-size:14px}
 #wish.done #greeting{color:#ffb354;font-weight:bold}
 #cakeTap{display:block;width:100%;position:relative;background:none;padding:0;border:0;overflow:hidden;isolation:isolate}
-#cakeTap img{display:block;width:100%;aspect-ratio:1672/941}
+#cakeTap img{display:block;width:100%;height:auto;aspect-ratio:1672/941}
 #cakeTap:disabled{opacity:1;cursor:default}
 #cakeTap:focus-visible{outline:3px solid orange;outline-offset:-4px}
 .wick{position:absolute;left:46.8%;top:0;width:14%;height:15%;background:radial-gradient(ellipse at center,#081326 33%,#081326ed 50%,transparent 75%)}
@@ -3365,6 +3288,7 @@ function showMainInvitation(){
     cover.hidden=true;
 
     mainInvitation.hidden=false;
+    startSideline();
 
     window.scrollTo({
 
@@ -4028,79 +3952,61 @@ function formatNumber(number){
 
 }
 
-function updateCountdown(){
-
-    const now=Date.now();
-
-    const difference=eventTime-now;
-
-    const timer=
-    document.getElementById("countdown");
-
-    if(difference<=0){
-
-        if(now<eventEnd){
-
-            timer.innerHTML=
-            '<div class="game-message">'+
-            '🏀 It’s Game Day!'+
-            '</div>';
-
-        }
-
-        else{
-
-            timer.innerHTML=
-            '<div class="game-message">'+
-            'Thank you for celebrating with us!'+
-            '</div>';
-
-            clearInterval(countdownInterval);
-
-        }
-
-        return;
-
-    }
-
-    const days=Math.floor(
-
-        difference/(1000*60*60*24)
-
-    );
-
-    const hours=Math.floor(
-
-        (difference/(1000*60*60))%24
-
-    );
-
-    const minutes=Math.floor(
-
-        (difference/(1000*60))%60
-
-    );
-
-    const seconds=Math.floor(
-
-        (difference/1000)%60
-
-    );
-
-    document.getElementById("days")
-    .textContent=formatNumber(days);
-
-    document.getElementById("hours")
-    .textContent=formatNumber(hours);
-
-    document.getElementById("minutes")
-    .textContent=formatNumber(minutes);
-
-    document.getElementById("seconds")
-    .textContent=formatNumber(seconds);
-
+const board=document.querySelector('#countdown');
+const patterns=['abcdef','bc','abdeg','abcdg','bcfg','acdfg','acdefg','abc','abcdefg','abcdfg'];
+function digits(value){
+ const lines=['M4 2H16','M18 4V16','M18 20V32','M4 34H16','M2 20V32','M2 4V16','M4 18H16'];
+ return '<svg aria-hidden="true" viewBox="-1 0 '+(value.length*25-3)+' 36">'+[...value].map((n,i)=>'<g transform="translate('+i*25+' 0)">'+lines.map((path,k)=>'<path d="'+path+'" stroke="currentColor" stroke-width="3.4" opacity="'+(patterns[n].includes('abcdefg'[k])?1:.07)+'"/>').join('')+'</g>').join('')+'</svg>';
 }
-
+function updateCountdown(){
+ const now=Date.now(),left=Math.ceil((eventTime-now)/1000);
+ if(left<=0){
+  const text=now<eventEnd?"It’s game day!":"Thank you for celebrating with us!";
+  if(board.textContent!==text){board.innerHTML='<div class="game-message">'+text+'</div>';board.setAttribute('aria-label',text)}
+  if(now>=eventEnd)clearInterval(countdownInterval);
+  return;
+ }
+ const values=[left/86400,left/3600%24,left/60%60,left%60].map(v=>formatNumber(Math.floor(v)));
+ const labels=['Days','Hours','Minutes','Seconds'];
+ board.setAttribute('aria-label',values.map((v,i)=>v+' '+labels[i]).join(', '));
+ values.forEach((v,i)=>{
+  let unit=board.children[i];
+  if(!unit){unit=document.createElement('div');unit.className='unit';board.append(unit)}
+  if(unit.dataset.value===v)return;
+  unit.dataset.value=v;
+  unit.innerHTML=digits(v)+'<b>'+labels[i].toUpperCase()+'</b>';
+  if(!reduceMotion)unit.firstChild.animate?.([{opacity:.55,transform:'translateY(-3px)'},{opacity:1,transform:'none'}],200);
+ });
+}
+function startSideline(){
+ const rail=document.getElementById('sideline'),ball=rail.querySelector('.runner');
+ rail.hidden=false;
+ let armed=false,queued=false;
+ function paint(){
+  queued=false;
+  if(document.querySelector('dialog[open]'))return;
+  const limit=document.documentElement.scrollHeight-innerHeight;
+  const progress=limit>0?Math.max(0,Math.min(1,scrollY/limit)):0;
+  if(progress<.85)armed=true;
+  rail.style.setProperty('--p',progress);
+  const goal=progress>=.999 && limit>0;
+  ball.style.transform='translateY('+(progress*(rail.clientHeight-32))+'px) rotate('+(progress*1440)+'deg)';
+  if(!goal)rail.classList.remove('scored');
+  if(goal&&armed){
+   armed=false;rail.classList.add('scored');
+   if(!reduceMotion&&ball.animate){
+    ball.animate([{transform:ball.style.transform},{transform:'translateY('+(rail.clientHeight-8)+'px) rotate(1500deg)',opacity:0}],{duration:390,fill:'forwards'});
+    launchConfetti();
+   }
+  }
+  if(!goal)ball.getAnimations?.().forEach(a=>a.cancel());
+ }
+ function request(){if(!queued){queued=true;requestAnimationFrame(paint)}}
+ addEventListener('scroll',request,{passive:true});addEventListener('resize',request);
+ document.addEventListener('close',request,true);
+ if(window.ResizeObserver)new ResizeObserver(request).observe(document.querySelector('main'));
+ paint();
+}
 function startCountdown(){
 
     if(Date.now()<eventEnd){
@@ -4406,6 +4312,12 @@ function initializeScrollAnimations(){
 
 </script>
 
+<div id="sideline" aria-hidden="true" hidden>
+<div class="track"><div></div></div>
+<svg class="basket" viewBox="0 0 40 48"><rect x="2" y="1" width="36" height="25" rx="4" fill="#0b345e" stroke="#addefb" stroke-width="2"/><path d="M12 22V12H28V22" fill="none" stroke="white" stroke-width="2"/></svg>
+<svg class="runner" viewBox="-23 -23 46 46"><use href="#basketball"/></svg>
+<svg class="rim" viewBox="0 0 40 48"><path d="M5 22L12 43H28L35 22M6 23L25 43M34 23L15 43M15 23L30 36M25 23L10 36M9 33H31" stroke="#fff" stroke-width="1.5" fill="none"/><ellipse cx="20" cy="22" rx="16" ry="2" fill="none" stroke="#ff8d29" stroke-width="3"/></svg>
+</div>
 </body>
 
 </html>
